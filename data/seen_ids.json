@@ -1,59 +1,4 @@
 {
-  "0affa7c1dc8d2f29": {
-    "url": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941.html",
-    "title": "中央最低賃金審議会 (目安に関する小委員会)",
-    "first_seen": "2026-10-30T15:33:46.354473+00:00"
-  },
-  "4cb3db1e4743fbfa": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77119.html",
-    "title": "平成２５年生活扶助基準改定に関する最高裁判決への対応について",
-    "first_seen": "2026-10-30T15:33:46.354473+00:00"
-  },
-  "95acfb12c4b5de96": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77091.html",
-    "title": "輸入食品に対する検査命令の実施 （中国産おくら、その加工品）",
-    "first_seen": "2026-10-30T15:33:46.354473+00:00"
-  },
-  "9879dac0697c6941": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77107.html",
-    "title": "上野厚生労働大臣　閣議後記者会見のお知らせ",
-    "first_seen": "2026-10-30T15:33:46.354473+00:00"
-  },
-  "bb5822f5779ba81e": {
-    "url": "https://www.fsa.go.jp/receipt/soudansitu/index.html",
-    "title": "その他,個人情報流出の被害に遭われた方・ご心配のある方向けの相談窓口について掲載しました。",
-    "first_seen": "2026-10-30T15:33:46.829441+00:00"
-  },
-  "561408d7b08ce5c8": {
-    "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr260930a.pdf",
-    "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2026年10～12月）",
-    "first_seen": "2026-10-30T15:33:47.197525+00:00"
-  },
-  "7ecd4a231d08313b": {
-    "url": "http://www.boj.or.jp/paym/bond/ryudo.pdf",
-    "title": "国債市場の流動性指標（8月）",
-    "first_seen": "2026-10-30T15:33:47.197525+00:00"
-  },
-  "b38da9ab2b1fefdb": {
-    "url": "http://www.boj.or.jp/about/bcp/fso/fso260930a.pdf",
-    "title": "令和8年台風第18号に伴う災害等に対する金融上の措置について（鹿児島県）",
-    "first_seen": "2026-10-30T15:33:47.197525+00:00"
-  },
-  "fe809a8107f2b1ac": {
-    "url": "http://www.boj.or.jp/intl_finance/meeting/emeap/eme260930a.htm",
-    "title": "「AIに関するEMEAPノート：経済、金融安定、中央銀行業務への含意」の公表について",
-    "first_seen": "2026-10-30T15:33:47.197525+00:00"
-  },
-  "b396d42f8e73a11e": {
-    "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2608.pdf",
-    "title": "決済動向（8月）",
-    "first_seen": "2026-10-30T15:33:47.197525+00:00"
-  },
-  "8b3199f3a31539f0": {
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261030.html",
-    "title": "外国為替平衡操作の実施状況(令和8年9月29日～令和8年10月28日)",
-    "first_seen": "2026-10-30T15:33:47.847005+00:00"
-  },
   "b2255ce51c92d082": {
     "url": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html",
     "title": "その他,金融機関における貸付条件の変更等の状況についてを更新しました。",
@@ -3368,5 +3313,50 @@
     "url": "http://www.boj.or.jp/about/release_2026/rel261030a.htm",
     "title": "日本銀行の役員に就いている退職公務員等の状況等の公表について",
     "first_seen": "2026-11-29T15:07:03.728551+00:00"
+  },
+  "b3dea07fce5382f0": {
+    "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261030c.pdf",
+    "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2026年10～12月）［日程更新］",
+    "first_seen": "2026-11-29T22:28:49.630653+00:00"
+  },
+  "24d7bd98a414ed41": {
+    "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261030b.pdf",
+    "title": "米ドル資金供給オペレーションのオファー日程（2026年11月～2027年3月）",
+    "first_seen": "2026-11-29T22:28:49.630653+00:00"
+  },
+  "6d3cc650ff30f03a": {
+    "url": "http://www.boj.or.jp/about/release/sousaidouga.htm",
+    "title": "総裁記者会見（10月30日）動画の配信開始",
+    "first_seen": "2026-11-29T22:28:49.630653+00:00"
+  },
+  "70dd3d97dea5afb0": {
+    "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261030a.pdf",
+    "title": "「指数連動型上場投資信託受益権等の処分の指針」の一部改正について",
+    "first_seen": "2026-11-29T22:28:49.630653+00:00"
+  },
+  "8c29e6dcca62db90": {
+    "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030a.pdf",
+    "title": "当面の金融政策運営について",
+    "first_seen": "2026-11-29T22:28:49.630653+00:00"
+  },
+  "e402173398956dd3": {
+    "url": "http://www.boj.or.jp/mopo/outlook/gor2610a.pdf",
+    "title": "経済・物価情勢の展望（10月、基本的見解）",
+    "first_seen": "2026-11-29T22:28:49.630653+00:00"
+  },
+  "2f0fdc50d72cb934": {
+    "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030b.pdf",
+    "title": "（参考）経済・物価情勢の展望と基調的な物価上昇率に関連する各種指標",
+    "first_seen": "2026-11-29T22:28:49.630653+00:00"
+  },
+  "dd3c439a9316ce8c": {
+    "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030c.pdf",
+    "title": "（参考）ETFの売却ペースの見直しに関する決定（2026年10月）",
+    "first_seen": "2026-11-29T22:28:49.630653+00:00"
+  },
+  "822f616000021239": {
+    "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2609.pdf",
+    "title": "決済動向（9月）",
+    "first_seen": "2026-11-29T22:28:49.630653+00:00"
   }
 }
