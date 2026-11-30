@@ -1,9 +1,4 @@
 {
-  "b2255ce51c92d082": {
-    "url": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html",
-    "title": "その他,金融機関における貸付条件の変更等の状況についてを更新しました。",
-    "first_seen": "2026-10-31T00:24:16.447185+00:00"
-  },
   "1ee0f9a0ab66edc5": {
     "url": "https://www.mhlw.go.jp/kinkyu/151106.html",
     "title": "労働基準関係法令違反に係る公表事案",
@@ -3358,5 +3353,60 @@
     "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2609.pdf",
     "title": "決済動向（9月）",
     "first_seen": "2026-11-29T22:28:49.630653+00:00"
+  },
+  "ad82f9cc8cbfa857": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_261130_00001.html",
+    "title": "令和８年度「わたしと年金」エッセイの受賞者を決定しました",
+    "first_seen": "2026-11-30T03:56:51.699240+00:00"
+  },
+  "19071fb40c69973c": {
+    "url": "https://www.mhlw.go.jp/seisakunitsuite/soshiki/toukei/tp201104-01.html",
+    "title": "令和９年就労条件総合調査にご協力をお願いします",
+    "first_seen": "2026-11-30T03:56:51.699240+00:00"
+  },
+  "1f7aab21fa4e57d3": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-jiritsusuishin_00001.html",
+    "title": "採用情報（任期付職員（自立推進指導官）募集情報）",
+    "first_seen": "2026-11-30T03:56:51.699240+00:00"
+  },
+  "e0910cda784173d4": {
+    "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf",
+    "title": "決済動向（10月）",
+    "first_seen": "2026-11-30T03:56:52.690516+00:00"
+  },
+  "7cd941917cc7364d": {
+    "url": "http://www.boj.or.jp/about/nichigin_gp/ngp_release/ngp261130.htm",
+    "title": "学生向けコンテスト「第22回　日銀グランプリ」決勝大会の結果について",
+    "first_seen": "2026-11-30T03:56:52.690516+00:00"
+  },
+  "7e2159acaca4c63f": {
+    "url": "http://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+    "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
+    "first_seen": "2026-11-30T03:56:52.690516+00:00"
+  },
+  "e85a0e704abf3ed0": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm",
+    "title": "2年利付国債（第491回）の入札結果（令和8年11月30日入札）",
+    "first_seen": "2026-11-30T03:56:53.409747+00:00"
+  },
+  "09a3296aeb3f9f22": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261130.htm",
+    "title": "2年利付国債（第491回）の入札発行（令和8年11月30日入札）",
+    "first_seen": "2026-11-30T03:56:53.409747+00:00"
+  },
+  "92c4f8f12e2c5eb7": {
+    "url": "https://www.mof.go.jp/insideLink/20261119115918.html",
+    "title": "国債の償還予定額（令和8年12月分）",
+    "first_seen": "2026-11-30T03:56:53.409747+00:00"
+  },
+  "26e44188c8c4e1ac": {
+    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "title": "国債金利情報(令和8年11月27日)",
+    "first_seen": "2026-11-30T03:56:53.409747+00:00"
+  },
+  "067f20a3c0d7631c": {
+    "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/20261111182723.html",
+    "title": "国債投資家懇談会（第101回）議事の要点",
+    "first_seen": "2026-11-30T03:56:53.409747+00:00"
   }
 }
