@@ -1,24 +1,4 @@
 {
-  "1ee0f9a0ab66edc5": {
-    "url": "https://www.mhlw.go.jp/kinkyu/151106.html",
-    "title": "労働基準関係法令違反に係る公表事案",
-    "first_seen": "2026-10-31T06:39:22.610543+00:00"
-  },
-  "cf44483ed22ac952": {
-    "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/index.html",
-    "title": "労働災害発生状況",
-    "first_seen": "2026-10-31T06:39:22.610543+00:00"
-  },
-  "43e94f841ab6d5b9": {
-    "url": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi260918.pdf",
-    "title": "金融政策決定会合における主な意見（9月17、18日開催分）",
-    "first_seen": "2026-10-31T06:39:23.414837+00:00"
-  },
-  "f4394fd7fcecb58f": {
-    "url": "http://www.boj.or.jp/statistics/tk/tankan09a.htm",
-    "title": "短観（9月）＜概要、要旨＞",
-    "first_seen": "2026-10-31T06:39:23.414837+00:00"
-  },
   "739e5a8d3158fb21": {
     "url": "http://www.boj.or.jp/about/bcp/fso/fso261001a.pdf",
     "title": "令和8年台風第25号に伴う災害等に対する金融上の措置について（神奈川県）",
@@ -3408,5 +3388,80 @@
     "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/20261111182723.html",
     "title": "国債投資家懇談会（第101回）議事の要点",
     "first_seen": "2026-11-30T03:56:53.409747+00:00"
+  },
+  "a98d8243ce1a9c49": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77736.html",
+    "title": "上野厚生労働大臣　閣議後記者会見のお知らせ",
+    "first_seen": "2026-11-30T15:01:31.829045+00:00"
+  },
+  "bdf8a30690ea3588": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77700.html",
+    "title": "第216回労働政策審議会労働条件分科会（資料）",
+    "first_seen": "2026-11-30T15:01:31.829045+00:00"
+  },
+  "dfb11d4c084e0ff1": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77654.html",
+    "title": "第153回脳死下での臓器提供事例に係る検証会議を開催します",
+    "first_seen": "2026-11-30T15:01:31.829045+00:00"
+  },
+  "f365f56aeabf6808": {
+    "url": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/m26/is2609.html",
+    "title": "医療施設動態調査（令和8(2026)年9月末概数）",
+    "first_seen": "2026-11-30T15:01:31.829045+00:00"
+  },
+  "1daf7f2a3d7f2bba": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77487.html",
+    "title": "第187回医学的検証作業グループ",
+    "first_seen": "2026-11-30T15:01:31.829045+00:00"
+  },
+  "e8e3c8f3c167196f": {
+    "url": "https://www.mhlw.go.jp/stf/shingi2_00105.html",
+    "title": "令和８年度第２回社会復帰促進等事業に関する検討会（開催案内）",
+    "first_seen": "2026-11-30T15:01:31.829045+00:00"
+  },
+  "03bbd9ae35d454d5": {
+    "url": "https://www.fsa.go.jp/policy/nisa2/products/index.html",
+    "title": "その他,つみたて投資枠対象商品届出一覧及びつみたて投資枠対象商品の概要を更新しました。",
+    "first_seen": "2026-11-30T15:01:32.214729+00:00"
+  },
+  "72a8f2b2786822da": {
+    "url": "https://www.fsa.go.jp/policy/pjlamc/vc/vcrhs-2.html",
+    "title": "「ベンチャーキャピタルにおいて推奨・期待される事項（VCRHs）」の改訂について公表しました。",
+    "first_seen": "2026-11-30T15:01:32.214729+00:00"
+  },
+  "dc40701dfa7d6b64": {
+    "url": "https://www.fsa.go.jp/news/r8/singi/20261130.html",
+    "title": "「ベンチャーキャピタルにおいて推奨・期待される事項」（改訂案）に対するパブリックコメントの結果等について公表しました。",
+    "first_seen": "2026-11-30T15:01:32.214729+00:00"
+  },
+  "fb5c65a8571999ee": {
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261130/20261130.html",
+    "title": "株式会社プレナスに対する行政処分について公表しました。",
+    "first_seen": "2026-11-30T15:01:32.214729+00:00"
+  },
+  "eab71f463e555264": {
+    "url": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html",
+    "title": "国際関係,「Singapore FinTech Festival」、「Morgan Stanley Twenty-Fifth Annual Asia Pacific Summit」における伊藤金融庁長官の講演原稿（英語）を掲載しました。",
+    "first_seen": "2026-11-30T15:01:32.214729+00:00"
+  },
+  "d62d72571e413b2f": {
+    "url": "https://www.fsa.go.jp/policy/kachoukin/05/2026/20261130-01.html",
+    "title": "その他,審判手続のデジタル化について公表しました。",
+    "first_seen": "2026-11-30T15:01:32.214729+00:00"
+  },
+  "8079d4eaf26306aa": {
+    "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+    "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2026年10～12月）［日程更新］",
+    "first_seen": "2026-11-30T15:01:32.970604+00:00"
+  },
+  "29b36b220abb7a07": {
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261130.html",
+    "title": "外国為替平衡操作の実施状況(令和8年10月29日～令和8年11月26日)",
+    "first_seen": "2026-11-30T15:01:33.354316+00:00"
+  },
+  "a2c5fd85c1a9cf2d": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130a.htm",
+    "title": "2年利付国債（第491回）の第II非価格競争入札結果（令和8年11月30日入札）",
+    "first_seen": "2026-11-30T15:01:33.354316+00:00"
   }
 }
