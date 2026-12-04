@@ -1,74 +1,4 @@
 {
-  "78ac59255e7a20bc": {
-    "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/m2026/06.html",
-    "title": "「人口動態統計月報（概数）」令和８（2026）年６月分",
-    "first_seen": "2026-11-04T08:39:37.869455+00:00"
-  },
-  "a4453239b22f086a": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77153.html",
-    "title": "第138回社会保障審議会介護保険部会の開催について",
-    "first_seen": "2026-11-04T08:39:37.869455+00:00"
-  },
-  "93ee5eec9c48e4a6": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77142.html",
-    "title": "第１回令和８年度管理栄養士国家試験出題基準（ガイドライン）改定検討会　資料",
-    "first_seen": "2026-11-04T08:39:37.869455+00:00"
-  },
-  "16b7542322c76077": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77017.html",
-    "title": "令和８年度第７回化学物質管理に係る専門家検討会を開催します",
-    "first_seen": "2026-11-04T08:39:37.869455+00:00"
-  },
-  "5e0cdd72a03b4117": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77162.html",
-    "title": "社会保障審議会（介護保険部会）",
-    "first_seen": "2026-11-04T08:39:37.869455+00:00"
-  },
-  "3bbbb7db147180b4": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_76893.html",
-    "title": "令和８年度 人生会議（ACP）普及・啓発イベント 『自分らしく生き抜くために「人生会議」はじめてみませんか？ 2026 in 和歌山』開催レポート、アーカイブ動画を公開",
-    "first_seen": "2026-11-04T08:39:37.869455+00:00"
-  },
-  "ee47dc1a6bda3e51": {
-    "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261030.xlsx",
-    "title": "日本銀行が保有する国債の銘柄別残高",
-    "first_seen": "2026-11-04T08:39:38.489485+00:00"
-  },
-  "a6062e3df7337a17": {
-    "url": "http://www.boj.or.jp/statistics/boj/other/col/col2610.xlsx",
-    "title": "日本銀行が受入れている担保の残高（10月末）",
-    "first_seen": "2026-11-04T08:39:38.489485+00:00"
-  },
-  "7206839b10b6ec4a": {
-    "url": "http://www.boj.or.jp/about/bcp/fin_bcp/fbcp261104a.pdf",
-    "title": "訓練目的の共通担保資金供給オペの実施について",
-    "first_seen": "2026-11-04T08:39:38.489485+00:00"
-  },
-  "f52e1fd855571236": {
-    "url": "http://www.boj.or.jp/statistics/boj/fm/juqp/juqp2610.xlsx",
-    "title": "日銀当座預金増減要因（10月見込み）",
-    "first_seen": "2026-11-04T08:39:38.489485+00:00"
-  },
-  "12ddd1b51acaebcd": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/ichiran224.htm",
-    "title": "買入消却入札による買入れの詳細及び累計（令和8年10月実施分）",
-    "first_seen": "2026-11-04T08:39:39.299333+00:00"
-  },
-  "c4d7a25252d1d3dc": {
-    "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/proceedings/material/20261104zaiseia.html",
-    "title": "財政制度分科会（令和8年11月4日開催）資料一覧",
-    "first_seen": "2026-11-04T08:39:39.299333+00:00"
-  },
-  "fe6ece6b56fdd143": {
-    "url": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202611a.pdf",
-    "title": "財政資金対民間収支（令和8年11月見込）",
-    "first_seen": "2026-11-04T08:39:39.299333+00:00"
-  },
-  "3a0a9cf86fde45ab": {
-    "url": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202610gaiyo.htm",
-    "title": "財政資金対民間収支（令和8年10月中実績）の概要",
-    "first_seen": "2026-11-04T08:39:39.299333+00:00"
-  },
   "4081c03501b3e764": {
     "url": "https://www.mhlw.go.jp/stf/newpage_76961.html",
     "title": "令和８年度（令和７年度からの繰越分）医療提供体制施設整備交付金（２次募集）の交付額の内示について",
@@ -3668,5 +3598,145 @@
     "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-result261203.htm",
     "title": "交付税及び譲与税配付金特別会計の借入金の入札結果（令和8年12月3日入札）",
     "first_seen": "2026-12-04T04:58:44.828785+00:00"
+  },
+  "9aa1e2f7fe10b47a": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-torikeshi-kenkoukikikanritaisakusuishinsenmonkan.html",
+    "title": "採用情報（任期付職員（健康危機管理対策推進専門官）募集情報の取消し）",
+    "first_seen": "2026-12-04T13:59:16.377681+00:00"
+  },
+  "d0d01431007382ae": {
+    "url": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html",
+    "title": "中央最低賃金審議会 (検討小委員会)",
+    "first_seen": "2026-12-04T13:59:16.377681+00:00"
+  },
+  "b9d409c71b852a85": {
+    "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/m2026/07.html",
+    "title": "「人口動態統計月報（概数）」令和８（2026）年７月分",
+    "first_seen": "2026-12-04T13:59:16.377681+00:00"
+  },
+  "a0e25396b6578267": {
+    "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00107.html",
+    "title": "「第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム」を開催します（開催案内）",
+    "first_seen": "2026-12-04T13:59:16.377681+00:00"
+  },
+  "e642b1051ef953a9": {
+    "url": "https://www.mhlw.go.jp/career-award/",
+    "title": "「グッドキャリア企業アワード2026」受賞企業の取組内容掲載",
+    "first_seen": "2026-12-04T13:59:16.377681+00:00"
+  },
+  "127527c1c7c90a2e": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77708.html",
+    "title": "第30回所属集団判定会議の開催",
+    "first_seen": "2026-12-04T13:59:16.377681+00:00"
+  },
+  "522f5b65fe9f961c": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77693.html",
+    "title": "ロシア連邦政府等から提供された抑留者に関する資料を日本側の資料と照合し、抑留中に死亡した者の個人を特定しました",
+    "first_seen": "2026-12-04T13:59:16.377681+00:00"
+  },
+  "355a78b4269e4d51": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_76883.html",
+    "title": "薬事審議会令和８年度第１回血液事業部会（資料）",
+    "first_seen": "2026-12-04T13:59:16.377681+00:00"
+  },
+  "f6b0b2a4c3beb454": {
+    "url": "https://www.mhlw.go.jp/topics/bukyoku/syakai/soren/index.html",
+    "title": "ロシア連邦政府等から提供された抑留者に関する資料について（資料の一覧や死亡者名簿が閲覧できます）",
+    "first_seen": "2026-12-04T13:59:16.377681+00:00"
+  },
+  "f0cd060a7496acc6": {
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/c_award_jirei.html",
+    "title": "「グッドキャリア企業アワード2026」受賞企業の好事例集を掲載しました",
+    "first_seen": "2026-12-04T13:59:16.377681+00:00"
+  },
+  "3da375a0fb93ce11": {
+    "url": "https://www.fsa.go.jp/singi/singi_kigyou/gijiroku/hoshou/20261029.html",
+    "title": "企業会計審議会第３回サステナビリティ情報保証部会議事録について掲載しました。",
+    "first_seen": "2026-12-04T13:59:17.002458+00:00"
+  },
+  "19e9d191182cb057": {
+    "url": "https://www.fsa.go.jp/news/r8/singi/20261211.html",
+    "title": "企業会計審議会総会の開催について掲載しました。",
+    "first_seen": "2026-12-04T13:59:17.002458+00:00"
+  },
+  "43d01afa7f268b33": {
+    "url": "https://www.fsa.go.jp/news/r8/sonota/20261204-1/20261204.html",
+    "title": "監査法人及び公認会計士の懲戒処分等について公表しました。",
+    "first_seen": "2026-12-04T13:59:17.002458+00:00"
+  },
+  "598ab1c69501cc87": {
+    "url": "https://www.fsa.go.jp/news/r8/sonota/20261204-2/20261204.html",
+    "title": "監査法人やまぶきに対する課徴金納付命令に係る審判手続開始の決定について公表しました。",
+    "first_seen": "2026-12-04T13:59:17.002458+00:00"
+  },
+  "5a4e7f82c8107666": {
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261204/20261204.html",
+    "title": "後見制度支援預貯金・後見制度支援信託の導入状況調査の結果について公表しました。",
+    "first_seen": "2026-12-04T13:59:17.002458+00:00"
+  },
+  "b927b8a431629a0f": {
+    "url": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijiroku/20261030.html",
+    "title": "金融審議会「保険制度ワーキング・グループ」（第２回）議事録について公表しました。",
+    "first_seen": "2026-12-04T13:59:17.002458+00:00"
+  },
+  "32fc353a50984cd7": {
+    "url": "https://www.fsa.go.jp/soudan/2026soudan07-09/2026_07-09.html",
+    "title": "「金融サービス利用者相談室」における相談等の受付状況等（期間：令和８年７月１日～同年９月30日）について公表しました。",
+    "first_seen": "2026-12-04T13:59:17.002458+00:00"
+  },
+  "d8f64e6cbc4b231a": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261031.htm",
+    "title": "営業毎旬報告（10月31日現在）",
+    "first_seen": "2026-12-04T13:59:17.307676+00:00"
+  },
+  "485e0d1df5d28e94": {
+    "url": "https://www.mof.go.jp/public_relations/conference/my20261204.html",
+    "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
+    "first_seen": "2026-12-04T13:59:18.212980+00:00"
+  },
+  "05a772e51054987a": {
+    "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
+    "title": "国債投資家懇談会（第101回）議事要旨",
+    "first_seen": "2026-12-04T13:59:18.212980+00:00"
+  },
+  "136a132dd0c7a16a": {
+    "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html",
+    "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
+    "first_seen": "2026-12-04T13:59:18.212980+00:00"
+  },
+  "1b969f9aef2eda54": {
+    "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/r082gai.html",
+    "title": "令和8年度第2・四半期国庫の状況の概要",
+    "first_seen": "2026-12-04T13:59:18.212980+00:00"
+  },
+  "4abeef27dc64d2d4": {
+    "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm",
+    "title": "個人向け国債の応募額（令和8年11月）",
+    "first_seen": "2026-12-04T13:59:18.212980+00:00"
+  },
+  "696275cd45f312f8": {
+    "url": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html",
+    "title": "令和8年度第2・四半期予算使用の状況の概要",
+    "first_seen": "2026-12-04T13:59:18.212980+00:00"
+  },
+  "9d79bf60c72939ba": {
+    "url": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2.html",
+    "title": "令和8年度第2・四半期予算使用の状況(財務省調査)",
+    "first_seen": "2026-12-04T13:59:18.212980+00:00"
+  },
+  "aa5d206948e4ea95": {
+    "url": "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2041.htm",
+    "title": "第58回住宅金融支援機構債券（グリーンボンド）に対する政府保証の付与",
+    "first_seen": "2026-12-04T13:59:18.212980+00:00"
+  },
+  "28ea7557ccc85a15": {
+    "url": "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2040.htm",
+    "title": "第556回日本高速道路保有・債務返済機構債券（ソーシャルボンド）に対する政府保証の付与",
+    "first_seen": "2026-12-04T13:59:18.212980+00:00"
+  },
+  "37b41ffdb6187d2e": {
+    "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261127184342.html",
+    "title": "外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類）",
+    "first_seen": "2026-12-04T13:59:18.212980+00:00"
   }
 }
