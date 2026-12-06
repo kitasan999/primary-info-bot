@@ -1,59 +1,4 @@
 {
-  "e24face43f55d9ea": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77180.html",
-    "title": "令和９年度全国安全週間（第100回）のスローガンを募集します",
-    "first_seen": "2026-11-06T15:40:39.624569+00:00"
-  },
-  "83d7d12b5e40ed0f": {
-    "url": "https://www.fsa.go.jp/news/r8/sonota/20261106/20261106.html",
-    "title": "現下の情勢を踏まえた金融機関利用者へのお願いについて公表しました。",
-    "first_seen": "2026-11-06T15:40:39.992657+00:00"
-  },
-  "ce6aa2d4e51eb288": {
-    "url": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-11/ginnsyou-11.html",
-    "title": "採用,職員を募集しています。（モニタリング高度化に係るシステムに関する業務に従事する専門調査員（非常勤職員））",
-    "first_seen": "2026-11-06T15:40:39.992657+00:00"
-  },
-  "2b930bbc2a3ea25c": {
-    "url": "https://www.fsa.go.jp/inter/etc/20261106/20261106.html",
-    "title": "国際関係,「日ＥＵ合同金融規制フォーラム」第７回会合の開催について公表しました。",
-    "first_seen": "2026-11-06T15:40:39.992657+00:00"
-  },
-  "056b02a91ea54ec5": {
-    "url": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261109.html",
-    "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第３回）の議事次第について公表しました。",
-    "first_seen": "2026-11-06T15:40:39.992657+00:00"
-  },
-  "430e00629b3d6a49": {
-    "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac260930.htm",
-    "title": "営業毎旬報告（9月30日現在）",
-    "first_seen": "2026-11-06T15:40:40.236278+00:00"
-  },
-  "49a3fa3f607a8c5c": {
-    "url": "http://www.boj.or.jp/statistics/boj/other/mbt/mbt2609.pdf",
-    "title": "マネタリーベースと日本銀行の取引（9月）",
-    "first_seen": "2026-11-06T15:40:40.236278+00:00"
-  },
-  "bcf03813837e3c48": {
-    "url": "http://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2609.pdf",
-    "title": "日本銀行の対政府取引（9月）",
-    "first_seen": "2026-11-06T15:40:40.236278+00:00"
-  },
-  "c1ae58a7a275b901": {
-    "url": "http://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2609.xlsx",
-    "title": "オペレーション（9月）",
-    "first_seen": "2026-11-06T15:40:40.236278+00:00"
-  },
-  "a66868f5148d0549": {
-    "url": "https://www.mof.go.jp/public_relations/conference/my20261106.html",
-    "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年11月6日(金曜日))",
-    "first_seen": "2026-11-06T15:40:41.444477+00:00"
-  },
-  "681ef08f2e5c50b3": {
-    "url": "https://www.mof.go.jp/policy/customs_tariff/trade/international/conference/ka20261106.html",
-    "title": "日蘭税関当局は、連携強化に関する協力文書を取り交わしました",
-    "first_seen": "2026-11-06T15:40:41.444477+00:00"
-  },
   "2357c707ac877bd4": {
     "url": "http://www.boj.or.jp/about/press/koen_2026/ko261107a.htm",
     "title": "【講演】植田総裁「日本の経常収支黒字と企業行動の変容」（IMF）",
@@ -3463,5 +3408,20 @@
     "url": "http://www.boj.or.jp/paym/bond/mbond_list/mbond261105.pdf",
     "title": "「債券市場参加者会合」（第25回）の開催について",
     "first_seen": "2026-12-05T21:11:10.920114+00:00"
+  },
+  "6b55f7abfad08667": {
+    "url": "http://www.boj.or.jp/about/release_2026/rel261106b.htm",
+    "title": "（金研ニュースレター）2026年カナダ銀行・フィラデルフィア連銀・日本銀行共催ワークショップ",
+    "first_seen": "2026-12-06T19:53:45.575840+00:00"
+  },
+  "137a071822fe242e": {
+    "url": "http://www.boj.or.jp/about/release_2026/rel261106a.htm",
+    "title": "日本銀行金融研究所　ファイナンス・ワークショップの開催",
+    "first_seen": "2026-12-06T19:53:45.575840+00:00"
+  },
+  "d67bcc7048f8a8bd": {
+    "url": "http://www.boj.or.jp/research/imes/dps/dps26.htm",
+    "title": "金融研究所ディスカッション・ペーパー・シリーズ（2026年収録分）",
+    "first_seen": "2026-12-06T19:53:45.575840+00:00"
   }
 }
