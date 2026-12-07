@@ -1,14 +1,4 @@
 {
-  "2357c707ac877bd4": {
-    "url": "http://www.boj.or.jp/about/press/koen_2026/ko261107a.htm",
-    "title": "【講演】植田総裁「日本の経常収支黒字と企業行動の変容」（IMF）",
-    "first_seen": "2026-11-06T21:16:43.794772+00:00"
-  },
-  "0d9b834f12b31453": {
-    "url": "http://www.boj.or.jp/statistics/market/short/call/call.xlsx",
-    "title": "コール市場残高（9月）",
-    "first_seen": "2026-11-06T21:16:43.794772+00:00"
-  },
   "e4fa32db1b3a6ba2": {
     "url": "http://www.boj.or.jp/statistics/br/bop_06/bpdata/diiqcy.htm",
     "title": "業種別・地域別直接投資（2026年第2四半期）",
@@ -3423,5 +3413,75 @@
     "url": "http://www.boj.or.jp/research/imes/dps/dps26.htm",
     "title": "金融研究所ディスカッション・ペーパー・シリーズ（2026年収録分）",
     "first_seen": "2026-12-06T19:53:45.575840+00:00"
+  },
+  "dd85f9309079fe59": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77846.html",
+    "title": "第14回自殺総合対策の推進に関する有識者会議資料",
+    "first_seen": "2026-12-07T01:44:43.807115+00:00"
+  },
+  "20e03e2ae049e863": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-harasumentotaisakukan.html",
+    "title": "採用情報（任期付職員（ハラスメント対策官）募集情報）",
+    "first_seen": "2026-12-07T01:44:43.807115+00:00"
+  },
+  "57670f1f0a9a968f": {
+    "url": "https://www.mhlw.go.jp/toukei/list/30-1b.html",
+    "title": "毎月勤労統計調査地方調査令和８年１月分～４月分結果の一部訂正について（令和８年12月７日）",
+    "first_seen": "2026-12-07T01:44:43.807115+00:00"
+  },
+  "a0a87f47baa166aa": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-cybersecuritytaisakusenmonkan.html",
+    "title": "採用情報（任期付職員（サイバーセキュリティ対策専門官）募集情報）",
+    "first_seen": "2026-12-07T01:44:43.807115+00:00"
+  },
+  "fee74d9569f06409": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-cybersecuritytaisakushidoukan.html",
+    "title": "採用情報（任期付職員（サイバーセキュリティ対策指導官）募集情報）",
+    "first_seen": "2026-12-07T01:44:43.807115+00:00"
+  },
+  "9d6921b9d1ad0ca0": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-shinrisitsuchouhosa.html",
+    "title": "採用情報（任期付職員（審理室長補佐）募集情報）",
+    "first_seen": "2026-12-07T01:44:43.807115+00:00"
+  },
+  "fec164c503decae2": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77820.html",
+    "title": "第140回社会保障審議会介護保険部会の資料について",
+    "first_seen": "2026-12-07T01:44:43.807115+00:00"
+  },
+  "4ea02ef667fac615": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/mbt/mbt2611.pdf",
+    "title": "マネタリーベースと日本銀行の取引（11月）",
+    "first_seen": "2026-12-07T01:44:44.432964+00:00"
+  },
+  "af7f0171990ebba6": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+    "title": "日本銀行の対政府取引（11月）",
+    "first_seen": "2026-12-07T01:44:44.432964+00:00"
+  },
+  "61ad6fe8971d2634": {
+    "url": "http://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "title": "オペレーション（11月）",
+    "first_seen": "2026-12-07T01:44:44.432964+00:00"
+  },
+  "f7db6d20802dd435": {
+    "url": "https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html",
+    "title": "障害のある方を対象とした募集について",
+    "first_seen": "2026-12-07T01:44:46.696544+00:00"
+  },
+  "b8816dbe4e09a335": {
+    "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/261207mn.html",
+    "title": "モンゴルとの租税条約の締結交渉を開始します",
+    "first_seen": "2026-12-07T01:44:46.696544+00:00"
+  },
+  "f74bc01f2d7c8083": {
+    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "title": "国債金利情報(令和8年12月4日)",
+    "first_seen": "2026-12-07T01:44:46.696544+00:00"
+  },
+  "e7fa50b300551226": {
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/data/0811.html",
+    "title": "外貨準備等の状況（令和8年11月末現在）",
+    "first_seen": "2026-12-07T01:44:46.696544+00:00"
   }
 }
