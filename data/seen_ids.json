@@ -1,29 +1,4 @@
 {
-  "e4fa32db1b3a6ba2": {
-    "url": "http://www.boj.or.jp/statistics/br/bop_06/bpdata/diiqcy.htm",
-    "title": "業種別・地域別直接投資（2026年第2四半期）",
-    "first_seen": "2026-11-07T15:26:03.920952+00:00"
-  },
-  "eb1500f680f54de4": {
-    "url": "http://www.boj.or.jp/research/brp/rer/rer261008.htm",
-    "title": "地域経済報告（さくらレポート、2026年10月）",
-    "first_seen": "2026-11-07T19:53:29.202261+00:00"
-  },
-  "ff12fa6cd0e2a31f": {
-    "url": "http://www.boj.or.jp/statistics/other/toukai/toukai.xlsx",
-    "title": "東海地域業況判断DI（9月）",
-    "first_seen": "2026-11-07T19:53:29.202261+00:00"
-  },
-  "f185b15593b25b9c": {
-    "url": "http://www.boj.or.jp/statistics/other/kantou/kantou.xlsx",
-    "title": "関東甲信越地域業況判断DI（9月）",
-    "first_seen": "2026-11-07T19:53:29.202261+00:00"
-  },
-  "943fb7fc4b9ebf26": {
-    "url": "https://www.mof.go.jp/about_mof/councils/study_on_chain/index.html",
-    "title": "国債のオンチェーン対応に関する研究会",
-    "first_seen": "2026-11-07T23:26:31.462503+00:00"
-  },
   "ba1cea33beffe48f": {
     "url": "http://www.boj.or.jp/finsys/macpru/mac261009a.pdf",
     "title": "第25回「金融庁・日本銀行連絡会」の開催について",
@@ -3563,5 +3538,35 @@
     "url": "http://www.boj.or.jp/statistics/market/short/call/call.xlsx",
     "title": "コール市場残高（11月）",
     "first_seen": "2026-12-07T11:00:14.699096+00:00"
+  },
+  "028d7185a02d0c4f": {
+    "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/2610p.html",
+    "title": "毎月勤労統計調査ー2026（令和8）年10月分結果速報",
+    "first_seen": "2026-12-08T00:27:00.121522+00:00"
+  },
+  "a1bab81f10ddf4b6": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77887.html",
+    "title": "認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて",
+    "first_seen": "2026-12-08T00:27:00.121522+00:00"
+  },
+  "e722caa669f098a7": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77883.html",
+    "title": "上野厚生労働大臣　閣議後記者会見のお知らせ",
+    "first_seen": "2026-12-08T00:27:00.121522+00:00"
+  },
+  "723cd29b52d01c88": {
+    "url": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
+    "title": "貸出・預金動向（11月）",
+    "first_seen": "2026-12-08T00:27:00.686368+00:00"
+  },
+  "b1bdf1d1002b6521": {
+    "url": "https://www.mof.go.jp/outside_link/20261207133814.html",
+    "title": "貿易統計(令和8年11月上中旬分速報)【税関ホームページ】",
+    "first_seen": "2026-12-08T00:27:03.590145+00:00"
+  },
+  "a38e33c85b352b52": {
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm",
+    "title": "令和8年10月中 国際収支状況（速報）の概要",
+    "first_seen": "2026-12-08T00:27:03.590145+00:00"
   }
 }
