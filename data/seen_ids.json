@@ -1,24 +1,4 @@
 {
-  "ba1cea33beffe48f": {
-    "url": "http://www.boj.or.jp/finsys/macpru/mac261009a.pdf",
-    "title": "第25回「金融庁・日本銀行連絡会」の開催について",
-    "first_seen": "2026-11-08T17:38:38.858379+00:00"
-  },
-  "190d1c48176536f0": {
-    "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261009a.pdf",
-    "title": "「適格担保の担保価格」の一部改正等について",
-    "first_seen": "2026-11-08T17:38:38.858379+00:00"
-  },
-  "15bf6699f78a413a": {
-    "url": "http://www.boj.or.jp/about/recruit/rec261009a.htm",
-    "title": "日本銀行に関する学生向けの説明会、職員との座談会、オープン・カンパニーへの参加募集について",
-    "first_seen": "2026-11-08T17:38:38.858379+00:00"
-  },
-  "67590a26ba7cb74f": {
-    "url": "http://www.boj.or.jp/paym/market/market2610.htm",
-    "title": "わが国短期金融市場の動向",
-    "first_seen": "2026-11-08T17:38:38.858379+00:00"
-  },
   "b723587901e1d531": {
     "url": "https://www.mhlw.go.jp/stf/newpage_77213.html",
     "title": "第138回社会保障審議会介護保険部会の資料について",
@@ -3688,5 +3668,10 @@
     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
     "title": "国債金利情報(令和8年12月7日)",
     "first_seen": "2026-12-08T11:39:33.156705+00:00"
+  },
+  "e15bd153d080ce48": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77937.html",
+    "title": "第６回　医療関係職種の安定的な養成・確保に関する検討会：資料",
+    "first_seen": "2026-12-08T23:09:04.096312+00:00"
   }
 }
