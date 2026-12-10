@@ -1,139 +1,4 @@
 {
-  "00c74f9fefa21170": {
-    "url": "https://www.mhlw.go.jp/web_magazine/",
-    "title": "WEBマガジン「厚生労働」（特集[技能五輪国際大会]ほか更新）",
-    "first_seen": "2026-11-10T03:11:23.072804+00:00"
-  },
-  "1d342a3794b3466e": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77189.html",
-    "title": "アルコール関連問題啓発週間（11月10日～11月16日）に伴い、 YouTube動画を公開します",
-    "first_seen": "2026-11-10T03:11:23.072804+00:00"
-  },
-  "dc1a8d002fa9a390": {
-    "url": "https://www.fsa.go.jp/ordinary/chuui/highrisk.html",
-    "title": "「無登録業者との取引は要注意！！～　無登録業者との取引は高リスク　～」のページを更新しました。",
-    "first_seen": "2026-11-10T03:11:23.516027+00:00"
-  },
-  "bcc0a052bcc5f028": {
-    "url": "https://www.fsa.go.jp/common/recruit/r8/shiho-05/shiho-05.html",
-    "title": "採用,職員を募集しています。（保険会社等のモニタリング業務等に従事する職員【弁護士】）",
-    "first_seen": "2026-11-10T03:11:23.516027+00:00"
-  },
-  "3d27b7642ce00ba9": {
-    "url": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2610.pdf",
-    "title": "貸出・預金動向（10月）",
-    "first_seen": "2026-11-10T03:11:24.163331+00:00"
-  },
-  "94d7af8fb87a74e5": {
-    "url": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261030.pdf",
-    "title": "金融政策決定会合における主な意見（10月29、30日開催分）",
-    "first_seen": "2026-11-10T03:11:24.163331+00:00"
-  },
-  "546aa732393d1fba": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261110.htm",
-    "title": "交付税及び譲与税配付金特別会計の借入金の入札予定（令和8年11月10日公表）",
-    "first_seen": "2026-11-10T03:11:24.653940+00:00"
-  },
-  "ed9331c9b98ec288": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261110.htm",
-    "title": "30年利付国債（第92回）の入札発行（令和8年11月10日入札）",
-    "first_seen": "2026-11-10T03:11:24.653940+00:00"
-  },
-  "d9e9c2620a50ebd0": {
-    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-    "title": "国債金利情報(令和8年11月9日)",
-    "first_seen": "2026-11-10T03:11:24.653940+00:00"
-  },
-  "d4085c6078bb42ea": {
-    "url": "https://www.mof.go.jp/outside_link/20261109104812.html",
-    "title": "貿易統計(令和8年10月上中旬分速報)【税関ホームページ】",
-    "first_seen": "2026-11-10T03:11:24.653940+00:00"
-  },
-  "befe919ea0e9ddb3": {
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg2026hfy.htm",
-    "title": "令和8年度上期中 国際収支状況（速報）の概要",
-    "first_seen": "2026-11-10T03:11:24.653940+00:00"
-  },
-  "a203ff779b90a30a": {
-    "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202609.htm",
-    "title": "令和8年9月中 国際収支状況（速報）の概要",
-    "first_seen": "2026-11-10T03:11:24.653940+00:00"
-  },
-  "13b9c64bf1379364": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77344.html",
-    "title": "第８回　医療扶助・健康管理支援等に関する検討会　議事録",
-    "first_seen": "2026-11-10T12:08:24.954957+00:00"
-  },
-  "6837704c3906e3ab": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77343.html",
-    "title": "第212回労働政策審議会労働条件分科会　議事録（2026年10月14日）",
-    "first_seen": "2026-11-10T12:08:24.954957+00:00"
-  },
-  "c614a595241b38fb": {
-    "url": "https://www.mhlw.go.jp/toukei/list/30-1b.html",
-    "title": "毎月勤労統計調査の掲載表の訂正について（令和８年11月10日）",
-    "first_seen": "2026-11-10T12:08:24.954957+00:00"
-  },
-  "630dac3003c6d195": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77319.html",
-    "title": "第60回「ねむの木賞」「高木賞」の贈呈式が行われます",
-    "first_seen": "2026-11-10T12:08:24.954957+00:00"
-  },
-  "08e842ed0c6b1bf6": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77165.html",
-    "title": "第26回成年後見制度利用促進専門家会議　開催案内",
-    "first_seen": "2026-11-10T12:08:24.954957+00:00"
-  },
-  "4e8c4d117dc68540": {
-    "url": "https://www.mhlw.go.jp/stf/houdou/0000212707_00059.html",
-    "title": "残留限度値を超えるΔ９-THCが検出された製品に対する注意喚起について",
-    "first_seen": "2026-11-10T12:08:24.954957+00:00"
-  },
-  "943711e1cfee67d7": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77176.html",
-    "title": "「第２回毎月勤労統計調査の調査手法の検討等に関するワーキンググループ」の開催について",
-    "first_seen": "2026-11-10T12:08:24.954957+00:00"
-  },
-  "4bd0c5525f6ba8e9": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_76846.html",
-    "title": "第215回労働政策審議会労働条件分科会　開催案内",
-    "first_seen": "2026-11-10T12:08:24.954957+00:00"
-  },
-  "ed0bb8cfe0abd512": {
-    "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261110114158.html",
-    "title": "片山大臣とベトナムのゴー・ヴァン・トゥアン財政大臣との面会（令和8年11月10日（火））",
-    "first_seen": "2026-11-10T12:08:27.381014+00:00"
-  },
-  "365a43b0545eaab9": {
-    "url": "https://www.mof.go.jp/public_relations/conference/my20261110.html",
-    "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年11月10日(火曜日))",
-    "first_seen": "2026-11-10T12:08:27.381014+00:00"
-  },
-  "7d371022048e0dc9": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261110a.htm",
-    "title": "30年利付国債（第92回）の第II非価格競争入札結果（令和8年11月10日入札）",
-    "first_seen": "2026-11-10T12:08:27.381014+00:00"
-  },
-  "4a7c5f0302a7b1f9": {
-    "url": "https://www.mof.go.jp/outside_link/20261110104032.html",
-    "title": "豪州との間で職員の派遣に関する覚書に署名しました",
-    "first_seen": "2026-11-10T12:08:27.381014+00:00"
-  },
-  "574fa339e641b5f7": {
-    "url": "https://www.mof.go.jp/jgbs/reference/gbb/202609.html",
-    "title": "国債及び借入金並びに政府保証債務現在高（令和8年9月末現在）",
-    "first_seen": "2026-11-10T12:08:27.381014+00:00"
-  },
-  "76fc5e866be988a9": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261110.htm",
-    "title": "エネルギー対策特別会計の借入金の入札結果（令和8年11月10日入札）",
-    "first_seen": "2026-11-10T12:08:27.381014+00:00"
-  },
-  "c7d46045a50afa01": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261110.htm",
-    "title": "30年利付国債（第92回）の入札結果（令和8年11月10日入札）",
-    "first_seen": "2026-11-10T12:08:27.381014+00:00"
-  },
   "c54e73b9444787b6": {
     "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ningen-kagaku/seminar-kasumigaseki.html",
     "title": "公務研究セミナーin霞が関のご案内",
@@ -3493,5 +3358,155 @@
     "url": "https://www.mof.go.jp/application-contact/procurement/20211005180654.html",
     "title": "国の災害用備蓄食品の有効活用の取組みについて",
     "first_seen": "2026-12-10T00:36:18.642836+00:00"
+  },
+  "156551223f4e3427": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77997.html",
+    "title": "第82回ハンセン病元患者家族補償金認定審査会",
+    "first_seen": "2026-12-10T15:03:37.681983+00:00"
+  },
+  "8c96235ca7ca17ed": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77952.html",
+    "title": "第２回令和８年度管理栄養士国家試験出題基準（ガイドライン）改定検討会　資料",
+    "first_seen": "2026-12-10T15:03:37.681983+00:00"
+  },
+  "8930423bd4cbc65e": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77909.html",
+    "title": "薬事審議会を開催します",
+    "first_seen": "2026-12-10T15:03:37.681983+00:00"
+  },
+  "f857075f25472c0f": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77879.html",
+    "title": "第10回小児がん拠点病院等の指定に関する検討会（開催案内）",
+    "first_seen": "2026-12-10T15:03:37.681983+00:00"
+  },
+  "831065c26638e2e3": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77878.html",
+    "title": "第６回がんゲノム医療中核拠点病院等の指定に関する検討会（開催案内）",
+    "first_seen": "2026-12-10T15:03:37.681983+00:00"
+  },
+  "3ccc8a27e028cf53": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77505.html",
+    "title": "第３回 日本人のための食事ガイド（仮称）ワーキンググループの開催について",
+    "first_seen": "2026-12-10T15:03:37.681983+00:00"
+  },
+  "635f2c0f49ab3049": {
+    "url": "https://www.mhlw.go.jp/toukei/list/113-1-seigo.html",
+    "title": "食肉検査等情報還元調査",
+    "first_seen": "2026-12-10T15:03:37.681983+00:00"
+  },
+  "2c622fae8f0ac7ab": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-koureisyajyuukyofukushisenmonkan.html",
+    "title": "採用情報（任期付職員（高齢者住居福祉専門官又は主査）募集情報）",
+    "first_seen": "2026-12-10T15:03:37.681983+00:00"
+  },
+  "72a0df9211736e61": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77428.html",
+    "title": "「生涯現役地域づくり環境整備事業（令和８年度開始分・第２次募集）」の実施団体候補を決定",
+    "first_seen": "2026-12-10T15:03:37.681983+00:00"
+  },
+  "86e9447c578aaf81": {
+    "url": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html",
+    "title": "企業会計審議会総会　議事次第について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "7e77061c51c5885d": {
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html",
+    "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "3caaa2286cf4f104": {
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html",
+    "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "88f65693dee4ff65": {
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html",
+    "title": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "b420926a608a6697": {
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html",
+    "title": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "c6da1a3ae1cc0275": {
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html",
+    "title": "（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "2680a0b5c56f6ea8": {
+    "url": "https://www.fsa.go.jp/common/20251204.html",
+    "title": "その他,北朝鮮人権侵害問題啓発週間（12月10日～12月16日）について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "3133bea7aaadb484": {
+    "url": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261209.html",
+    "title": "金融審議会「保険制度ワーキング・グループ」（第３回）議事次第について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "f47a492d5457e6fd": {
+    "url": "https://www.fsa.go.jp/inter/bis/20261208/20261208.html",
+    "title": "国際関係,バーゼル銀行監督委員会によるプレス・リリースについて公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "2e77b94f2f34b4eb": {
+    "url": "https://www.fsa.go.jp/common/about/research/20261208/20261208.html",
+    "title": "その他,「海外における再保険キャプティブ制度に関する調査」報告書について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "0968a95f2550cfc2": {
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261208.html",
+    "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示の一部改正（案）」について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "f712e7a2a4f0d5ef": {
+    "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261201-1.html",
+    "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月１日）について掲載しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "5db56a7622fe8f93": {
+    "url": "https://www.fsa.go.jp/singi/kabushikishijoukouzou/gijiyoushi/261113.html",
+    "title": "「株式市場構造の在り方に関する有識者会議」（第１回）議事要旨について公表しました。",
+    "first_seen": "2026-12-10T15:03:38.009082+00:00"
+  },
+  "f5d8dde950eb4547": {
+    "url": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
+    "title": "フェイルの発生状況（11月）",
+    "first_seen": "2026-12-10T15:03:38.222356+00:00"
+  },
+  "f7e777bf98948996": {
+    "url": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
+    "title": "（論文）金融研究所DPSの掲載について",
+    "first_seen": "2026-12-10T15:03:38.222356+00:00"
+  },
+  "8b149d41c137ea03": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm",
+    "title": "5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
+    "first_seen": "2026-12-10T15:03:38.752693+00:00"
+  },
+  "e05cfdca062dbb27": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm",
+    "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
+    "first_seen": "2026-12-10T15:03:38.752693+00:00"
+  },
+  "4fc44073b6a8e939": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
+    "title": "5年利付国債（第190回）の入札結果（令和8年12月10日入札）",
+    "first_seen": "2026-12-10T15:03:38.752693+00:00"
+  },
+  "4dde338b94f76aa8": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+    "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+    "first_seen": "2026-12-10T15:03:38.752693+00:00"
+  },
+  "9f3d0d1009e6501c": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+    "title": "20年利付国債（12月債）の発行予定額等（令和8年12月10日公表）",
+    "first_seen": "2026-12-10T15:03:38.752693+00:00"
+  },
+  "02fda0c62efc2c1d": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261210.htm",
+    "title": "国庫短期証券（第1427回）の発行予定額等",
+    "first_seen": "2026-12-10T15:03:38.752693+00:00"
   }
 }
