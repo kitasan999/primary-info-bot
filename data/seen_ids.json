@@ -1,29 +1,4 @@
 {
-  "c54e73b9444787b6": {
-    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ningen-kagaku/seminar-kasumigaseki.html",
-    "title": "公務研究セミナーin霞が関のご案内",
-    "first_seen": "2026-11-11T01:01:20.918371+00:00"
-  },
-  "9972bb77f43f0541": {
-    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html",
-    "title": "インフルエンザに関する報道発表資料を更新しました",
-    "first_seen": "2026-11-11T01:01:20.918371+00:00"
-  },
-  "b4a89f83eab35502": {
-    "url": "http://www.boj.or.jp/statistics/money/ms/ms2610.pdf",
-    "title": "マネーストック（10月）",
-    "first_seen": "2026-11-11T01:01:21.671370+00:00"
-  },
-  "91a517cd2fef8abf": {
-    "url": "https://www.mof.go.jp/policy/international_policy/financial_cooperation_in_asia/cmi/pressrelease/20261110140015.html",
-    "title": "チェンマイ・イ二シアティブ（ＣＭＩＭ）契約書の改訂が発効しました",
-    "first_seen": "2026-11-11T01:01:22.420827+00:00"
-  },
-  "f0a7f522e6ed235d": {
-    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-    "title": "国債金利情報(令和8年11月10日)",
-    "first_seen": "2026-11-11T01:01:22.420827+00:00"
-  },
   "3d085dd764380ff5": {
     "url": "https://www.mhlw.go.jp/stf/newpage_77206.html",
     "title": "令和８年度第６回医薬品等安全対策部会安全対策調査会 議事録",
@@ -3508,5 +3483,110 @@
     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261210.htm",
     "title": "国庫短期証券（第1427回）の発行予定額等",
     "first_seen": "2026-12-10T15:03:38.752693+00:00"
+  },
+  "7092d13342d200c5": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77987.html",
+    "title": "一人親方の特別加入団体の保険関係消滅について",
+    "first_seen": "2026-12-11T07:55:37.901595+00:00"
+  },
+  "fc7c7dda90e82922": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77424.html",
+    "title": "令和８年度リスクコミュニケーション「ゼロから始める！化学物質管理セミナー」の開催について",
+    "first_seen": "2026-12-11T07:55:37.901595+00:00"
+  },
+  "bac4e02891fbc89e": {
+    "url": "https://www.mhlw.go.jp/wp/yosan/other/r07/kessan.html",
+    "title": "政策と決算との対応について",
+    "first_seen": "2026-12-11T07:55:37.901595+00:00"
+  },
+  "49d05f0ad094860d": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ishikyouyoushikensenmonkan.html",
+    "title": "採用情報（任期付職員（医師共用試験専門官又は主査）募集情報）",
+    "first_seen": "2026-12-11T07:55:37.901595+00:00"
+  },
+  "4460e4972b1b9793": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ijikachohosa.html",
+    "title": "採用情報（任期付職員（医事課長補佐又は主査）募集情報）",
+    "first_seen": "2026-12-11T07:55:37.901595+00:00"
+  },
+  "05ab7828b2b4bccb": {
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
+    "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+    "first_seen": "2026-12-11T07:55:38.435903+00:00"
+  },
+  "97c141c687c177e3": {
+    "url": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html",
+    "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
+    "first_seen": "2026-12-11T07:55:38.435903+00:00"
+  },
+  "1e21dab4a77b6fd8": {
+    "url": "https://www.fsa.go.jp/search/20261211.html",
+    "title": "その他,2027年版EDINETタクソノミについて公表しました。",
+    "first_seen": "2026-12-11T07:55:38.435903+00:00"
+  },
+  "c7f30f315092ff77": {
+    "url": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+    "title": "通貨及び金融の調節に関する報告書",
+    "first_seen": "2026-12-11T07:55:38.866630+00:00"
+  },
+  "4d80e6ebddb0accb": {
+    "url": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm",
+    "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
+    "first_seen": "2026-12-11T07:55:38.866630+00:00"
+  },
+  "3d27b7642ce00ba9": {
+    "url": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2610.pdf",
+    "title": "貸出・預金動向（10月）",
+    "first_seen": "2026-12-11T07:55:38.866630+00:00"
+  },
+  "94d7af8fb87a74e5": {
+    "url": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261030.pdf",
+    "title": "金融政策決定会合における主な意見（10月29、30日開催分）",
+    "first_seen": "2026-12-11T07:55:38.866630+00:00"
+  },
+  "935326cc363bc8fa": {
+    "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/20261211fin.html",
+    "title": "フィンランドとの新租税条約について実質合意に至りました",
+    "first_seen": "2026-12-11T07:55:40.094548+00:00"
+  },
+  "5af717b9675dd910": {
+    "url": "https://www.mof.go.jp/insideLink/20261211134815.html",
+    "title": "「AI時代の人材・組織開発に関するワークショップ」第２回会合を開催しました",
+    "first_seen": "2026-12-11T07:55:40.094548+00:00"
+  },
+  "709ac4f1060b0ced": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm",
+    "title": "国庫短期証券（第1425回）の入札結果",
+    "first_seen": "2026-12-11T07:55:40.094548+00:00"
+  },
+  "4c3ea46b09bd278f": {
+    "url": "https://www.mof.go.jp/insideLink/20261210151123.html",
+    "title": "法人企業景気予測調査　財務局等別主要データを掲載しました",
+    "first_seen": "2026-12-11T07:55:40.094548+00:00"
+  },
+  "d03ce727db01ef65": {
+    "url": "https://www.mof.go.jp/insideLink/20261210152236.html",
+    "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合を開催しました",
+    "first_seen": "2026-12-11T07:55:40.094548+00:00"
+  },
+  "6707063e28fe220c": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm",
+    "title": "国庫短期証券（第1425回）の入札発行",
+    "first_seen": "2026-12-11T07:55:40.094548+00:00"
+  },
+  "8b717db768330f35": {
+    "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokusaibutsuryu_kaisai.html",
+    "title": "「国際物流と税関行政に関する懇談会」の開催について",
+    "first_seen": "2026-12-11T07:55:40.094548+00:00"
+  },
+  "027f2729afac9ae0": {
+    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "title": "国債金利情報(令和8年12月10日)",
+    "first_seen": "2026-12-11T07:55:40.094548+00:00"
+  },
+  "be061bb20c965f06": {
+    "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261211.htm",
+    "title": "新型窓口販売方式による5年利付国債（第190回）の発行条件等",
+    "first_seen": "2026-12-11T07:55:40.094548+00:00"
   }
 }
