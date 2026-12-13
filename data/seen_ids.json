@@ -1,54 +1,4 @@
 {
-  "8614af1b4dee5895": {
-    "url": "http://www.boj.or.jp/intl_finance/meeting/group/gro261013a.htm",
-    "title": "金融安定理事会によるG20財務大臣・中央銀行総裁へのレターの公表について",
-    "first_seen": "2026-11-12T21:44:12.902378+00:00"
-  },
-  "cfeafeb095d530b7": {
-    "url": "http://www.boj.or.jp/statistics/set/bffail/sjgb2609.pdf",
-    "title": "フェイルの発生状況（9月）",
-    "first_seen": "2026-11-12T21:44:12.902378+00:00"
-  },
-  "a9e167496c9e1e37": {
-    "url": "http://www.boj.or.jp/research/o_survey/ishiki2610.htm",
-    "title": "「生活意識に関するアンケート調査」（第107回）の結果",
-    "first_seen": "2026-11-12T21:44:12.902378+00:00"
-  },
-  "9f4b91dc6a849c0d": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77371.html",
-    "title": "後発医薬品を製造販売する企業の安定供給の取組に関する評価結果を公表します",
-    "first_seen": "2026-11-13T02:24:20.535683+00:00"
-  },
-  "4aba078c0bc958e6": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77355.html",
-    "title": "第13回自殺総合対策の推進に関する有識者会議資料",
-    "first_seen": "2026-11-13T02:24:20.535683+00:00"
-  },
-  "34793c8047e3bf34": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261113.htm",
-    "title": "流動性供給(第465回)入札の発行予定額等",
-    "first_seen": "2026-11-13T02:24:22.087834+00:00"
-  },
-  "105653f63eb92e13": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261113.htm",
-    "title": "国庫短期証券（第1421回）の発行予定額等",
-    "first_seen": "2026-11-13T02:24:22.087834+00:00"
-  },
-  "3ed24123d25099f5": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261113.htm",
-    "title": "国庫短期証券（第1419回）の入札発行",
-    "first_seen": "2026-11-13T02:24:22.087834+00:00"
-  },
-  "f1f38ae3cba8beea": {
-    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-    "title": "国債金利情報(令和8年11月12日)",
-    "first_seen": "2026-11-13T02:24:22.087834+00:00"
-  },
-  "63e800fe196580d1": {
-    "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261113.htm",
-    "title": "新型窓口販売方式による5年利付国債（第189回）の発行条件等",
-    "first_seen": "2026-11-13T02:24:22.087834+00:00"
-  },
   "b1e2553cfeb39f0d": {
     "url": "https://www.mhlw.go.jp/stf/kinkyu/20261113.html",
     "title": "Microsoft365の大規模障害について",
@@ -3418,5 +3368,40 @@
     "url": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html",
     "title": "片山大臣と世界銀行ドナフー専務理事との面会（令和8年12月12日（土））",
     "first_seen": "2026-12-12T16:32:20.294513+00:00"
+  },
+  "5a3a9fe1e9c8ea6c": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html",
+    "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
+    "first_seen": "2026-12-13T06:45:12.930099+00:00"
+  },
+  "963538ae5b4e93b0": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261110.xlsx",
+    "title": "日本銀行が保有する国債の銘柄別残高",
+    "first_seen": "2026-12-13T06:45:13.594816+00:00"
+  },
+  "4bf6a96a98e05eda": {
+    "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261112a.htm",
+    "title": "バーゼル銀行監督委員会による「統合されたガイドライン及びサウンド・プラクティス」の最終化及び市中協議文書「技術的改訂―統合されたガイドライン及びサウンド・プラクティス」の公表について",
+    "first_seen": "2026-12-13T06:45:13.594816+00:00"
+  },
+  "d93378a14f12dca9": {
+    "url": "http://www.boj.or.jp/statistics/set/bffail/sjgb2610.pdf",
+    "title": "フェイルの発生状況（10月）",
+    "first_seen": "2026-12-13T06:45:13.594816+00:00"
+  },
+  "8b23b19d5458b8de": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261110.htm",
+    "title": "営業毎旬報告（11月10日現在）",
+    "first_seen": "2026-12-13T06:45:13.594816+00:00"
+  },
+  "b727cf16d3ea2507": {
+    "url": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2610.pdf",
+    "title": "企業物価指数（10月）",
+    "first_seen": "2026-12-13T06:45:13.594816+00:00"
+  },
+  "373cb6fa706d7b30": {
+    "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261112a.htm",
+    "title": "「預金者別預金」（2026年9月）等の公表について",
+    "first_seen": "2026-12-13T06:45:13.594816+00:00"
   }
 }
