@@ -1,24 +1,4 @@
 {
-  "f6e0c26612ef3d29": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_33437.html",
-    "title": "厚生労働省本省係長級職員（一般職相当）採用選考 - 令和８年度第３期・第４期",
-    "first_seen": "2026-11-14T14:46:37.132766+00:00"
-  },
-  "8149615eb28b3a3d": {
-    "url": "http://www.boj.or.jp/paym/market/mkt261015a.pdf",
-    "title": "「市場調節に関する意見交換会」（2026年10月）の概要",
-    "first_seen": "2026-11-14T14:46:38.030654+00:00"
-  },
-  "5c6fa1dd1fc81819": {
-    "url": "http://www.boj.or.jp/intl_finance/meeting/group/gro261015b.htm",
-    "title": "金融安定理事会による市中協議文書「規制・監督の現代化に係る原則」の公表について",
-    "first_seen": "2026-11-14T19:43:02.795677+00:00"
-  },
-  "b42baf4be0707020": {
-    "url": "http://www.boj.or.jp/intl_finance/meeting/group/gro261015a.htm",
-    "title": "金融安定理事会による「G20金融規制改革の実施モニタリングレビュー：2026年報告書」の公表について",
-    "first_seen": "2026-11-14T19:43:02.795677+00:00"
-  },
   "6760d7ab1aab85c5": {
     "url": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127939.html",
     "title": "中央最低賃金審議会 (中央最低賃金審議会)",
@@ -3373,5 +3353,205 @@
     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
     "title": "国債金利情報(令和8年12月11日)",
     "first_seen": "2026-12-14T10:28:52.176802+00:00"
+  },
+  "136efc0d9c9b7735": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77944.html",
+    "title": "令和８年度キャリア教育推進連携シンポジウムを1月26日に開催します",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "9afa1f18a5e218df": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77843.html",
+    "title": "第63回厚生科学審議会疾病対策部会造血幹細胞移植委員会 (Web会議) を開催します",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "835cd53c06aecd2d": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78079.html",
+    "title": "第66回社会保障審議会生活保護基準部会　  資料",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "7e27816fa580f79f": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78038.html",
+    "title": "第225回社会保障審議会医療保険部会（ペーパーレス）の開催について",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "cb9e861e574ca6c0": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78025.html",
+    "title": "「第39回 労働政策審議会勤労者生活分科会」を開催します（開催案内）",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "5e25a6b956b2451e": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77903.html",
+    "title": "第280回社会保障審議会介護給付費分科会（Web会議）を開催します",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "7ff3f38e3d049e42": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_76114.html",
+    "title": "第７回「労働基準法における「労働者」に関する研究会」を開催します",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "763e9a972a1b109a": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78077.html",
+    "title": "「医療用医薬品の流通改善に関する懇談会」第43回会合の開催について",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "c9e79bf6655f1ed0": {
+    "url": "https://www.mhlw.go.jp/stf/shingi/other-isei_127251.html",
+    "title": "医療用医薬品の流通の改善に関する懇談会",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "910765911595badf": {
+    "url": "https://www.mhlw.go.jp/wp/yosan/kaiji/nenkin01.html",
+    "title": "決算に関する情報（年金特別会計）",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "1b214181e7be6f4e": {
+    "url": "https://www.mhlw.go.jp/wp/yosan/kaiji/roudou01.html",
+    "title": "決算に関する情報（労働保険特別会計）",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "72fab1a776fb3f3e": {
+    "url": "https://www.mhlw.go.jp/wp/yosan/kessan/gaiyo_r07.html",
+    "title": "令和７年度決算の概要",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "9736df62990a7a5f": {
+    "url": "https://www.mhlw.go.jp/wp/yosan/kessan/kaiji/r07.html",
+    "title": "令和７年度債権に係る情報開示",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "9a99f7532a34f739": {
+    "url": "https://www.mhlw.go.jp/stf/shingi2/0000198131_00059.html",
+    "title": "第112回社会保障審議会年金数理部会　資料",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "7078ed5ad1928739": {
+    "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00108.html",
+    "title": "第７回　健康・医療・介護情報利活用検討会 医療等情報の二次利用に関するワーキンググループの開催案内",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "a18d941a827fa4ab": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78055.html",
+    "title": "上野厚生労働大臣　閣議後記者会見のお知らせ",
+    "first_seen": "2026-12-15T08:17:39.079277+00:00"
+  },
+  "deeda82517df4392": {
+    "url": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
+    "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "b1121f58c5886537": {
+    "url": "https://www.fsa.go.jp/news/r8/hoken/20261215/20261215.html",
+    "title": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "7a6db96d5cc7ee47": {
+    "url": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215.html",
+    "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」報告について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "66584243c9ba7bad": {
+    "url": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215-2.html",
+    "title": "金融審議会「保険制度ワーキング・グループ」報告について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "8bdaa0a4e81c7b18": {
+    "url": "https://www.fsa.go.jp/inter/bis/20261215/20261215.html",
+    "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "458309cec97bc009": {
+    "url": "https://www.fsa.go.jp/inter/fsf/20261215/20261215.html",
+    "title": "国際関係,金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "b0e7d3bad565fe39": {
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215/20261215.html",
+    "title": "地域銀行の令和８年９月期決算の概要について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "825b99ca09267411": {
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215-1/20261215.html",
+    "title": "主要行等の令和８年９月期決算の概要について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "0de2c51f9ef6b186": {
+    "url": "https://www.fsa.go.jp/news/r8/sonota/20261215/20261215.html",
+    "title": "令和８年犯収法改正に係る規則（案）に対するパブリックコメントの実施について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "4dc331ff2b9eae35": {
+    "url": "https://www.fsa.go.jp/news/r8/singi/20261221.html",
+    "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）の開催について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "ae6e837c06f6ba05": {
+    "url": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/gijiroku/20261118.html",
+    "title": "金融審議会「ディスクロージャーワーキング・グループ」（第７回）議事録について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "c9f78ad9df7487a0": {
+    "url": "https://www.fsa.go.jp/news/r8/sonota/20261214/20261214.html",
+    "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催について公表しました。",
+    "first_seen": "2026-12-15T08:17:39.442664+00:00"
+  },
+  "8ad6c6db8f81b78a": {
+    "url": "http://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
+    "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
+    "first_seen": "2026-12-15T08:17:39.732369+00:00"
+  },
+  "4a58219f4abdce66": {
+    "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
+    "title": "バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」の公表について",
+    "first_seen": "2026-12-15T08:17:39.732369+00:00"
+  },
+  "7f0ab4af073a403b": {
+    "url": "http://www.boj.or.jp/statistics/tk/tankan12b.htm",
+    "title": "短観（12月）＜調査全容＞",
+    "first_seen": "2026-12-15T08:17:39.732369+00:00"
+  },
+  "533e83f6ebe9073c": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215a.htm",
+    "title": "流動性供給(第467回)入札において追加発行した国債の銘柄",
+    "first_seen": "2026-12-15T08:17:40.218124+00:00"
+  },
+  "2391c204d496dbe2": {
+    "url": "https://www.mof.go.jp/insideLink/20261214115329.html",
+    "title": "「AI時代の人材・組織開発に関するワークショップ」第３回会合を開催しました",
+    "first_seen": "2026-12-15T08:17:40.218124+00:00"
+  },
+  "ad349e15e0eaf5da": {
+    "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html",
+    "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催（令和8年12月15日）",
+    "first_seen": "2026-12-15T08:17:40.218124+00:00"
+  },
+  "6bd765783d6bdcc5": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215.htm",
+    "title": "流動性供給(第467回)入札結果",
+    "first_seen": "2026-12-15T08:17:40.218124+00:00"
+  },
+  "ce3ee99bdd4dd57d": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261215.htm",
+    "title": "流動性供給(第468回)入札の発行予定額等",
+    "first_seen": "2026-12-15T08:17:40.218124+00:00"
+  },
+  "529a543ccc3e8aea": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261215.htm",
+    "title": "流動性供給(第467回)入札",
+    "first_seen": "2026-12-15T08:17:40.218124+00:00"
+  },
+  "4a2cb21c3eb02981": {
+    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "title": "国債金利情報(令和8年12月14日)",
+    "first_seen": "2026-12-15T08:17:40.218124+00:00"
+  },
+  "645d482dc92052de": {
+    "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd.html",
+    "title": "国債市場特別参加者会合（第122回）議事の要点",
+    "first_seen": "2026-12-15T08:17:40.218124+00:00"
+  },
+  "f86ffcacac8fa90b": {
+    "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261215145626.html",
+    "title": "片山大臣と国際金融公社（IFC）のディオップ長官との面会（令和8年12月14日）",
+    "first_seen": "2026-12-15T08:17:40.218124+00:00"
   }
 }
