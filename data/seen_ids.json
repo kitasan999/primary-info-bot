@@ -1,109 +1,4 @@
 {
-  "208a2642222dfce5": {
-    "url": "https://www.fsa.go.jp/policy/pjlamc/initiativesbythefinancialindustry/20240124.html",
-    "title": "その他,大手金融機関グループ等の取組状況（運用力向上・ガバナンス強化等）について更新しました。",
-    "first_seen": "2026-11-16T04:55:21.551940+00:00"
-  },
-  "52bad3a132c930d7": {
-    "url": "https://www.fsa.go.jp/policy/pjlamc/emp/examples_of_initiatives.html",
-    "title": "その他,金融機関のEMPに係る取組事例一覧を更新しました。",
-    "first_seen": "2026-11-16T04:55:21.551940+00:00"
-  },
-  "e490c6ee8bb747a4": {
-    "url": "https://www.fsa.go.jp/common/recruit/r8/kanri-01/kanri-01.html",
-    "title": "採用,職員を募集しています。（自動車運転手）",
-    "first_seen": "2026-11-16T04:55:21.551940+00:00"
-  },
-  "89fd350f1ede115b": {
-    "url": "https://www.fsa.go.jp/news/r8/shouken/20261113/20261113.html",
-    "title": "令和８年金融商品取引法等改正に係る政令・内閣府令案等（サステナビリティ情報の開示・保証、スタートアップ企業への資金供給の促進関係）について公表しました。",
-    "first_seen": "2026-11-16T04:55:21.551940+00:00"
-  },
-  "f08f4c4db4766007": {
-    "url": "https://www.fsa.go.jp/singi/kabushikishijoukouzou/shiryou/20261113.html",
-    "title": "「株式市場構造の在り方に関する有識者会議」（第１回）議事次第について公表しました。",
-    "first_seen": "2026-11-16T04:55:21.551940+00:00"
-  },
-  "10fd230f72c9a7e9": {
-    "url": "http://www.boj.or.jp/about/press/koen_2026/ko261116a.htm",
-    "title": "【講演】高田審議委員「わが国の経済・物価情勢と金融政策：日本のマネー・資本市場転換、山は動くか」（徳島経済同友会）",
-    "first_seen": "2026-11-16T04:55:21.856798+00:00"
-  },
-  "02edb1673233a161": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261116.htm",
-    "title": "10年物価連動国債（第31回）の入札結果（令和8年11月16日入札）",
-    "first_seen": "2026-11-16T04:55:23.270683+00:00"
-  },
-  "4946a8fb4a616c6b": {
-    "url": "https://www.mof.go.jp/public_relations/conference/my20261113.html",
-    "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年11月13日(金曜日))",
-    "first_seen": "2026-11-16T04:55:23.270683+00:00"
-  },
-  "a10dfe5dbd3d91b7": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261116.htm",
-    "title": "10年物価連動国債（第31回）の入札発行（令和8年11月16日入札）",
-    "first_seen": "2026-11-16T04:55:23.270683+00:00"
-  },
-  "dd1a7df1c0bf666d": {
-    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-    "title": "国債金利情報(令和8年11月13日)",
-    "first_seen": "2026-11-16T04:55:23.270683+00:00"
-  },
-  "2b53c1b3c5163702": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77453.html",
-    "title": "上野厚生労働大臣　閣議後記者会見のお知らせ",
-    "first_seen": "2026-11-16T13:22:20.236212+00:00"
-  },
-  "c17d4aa36c847f38": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77273.html",
-    "title": "令和８年度（令和７年度からの繰越分）医療施設等施設整備費補助金の交付額について（４回目内示）",
-    "first_seen": "2026-11-16T13:22:20.236212+00:00"
-  },
-  "c260638d45ef3527": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77272.html",
-    "title": "令和８年度医療施設等施設整備費補助金の交付額の内示について （4回目内示）",
-    "first_seen": "2026-11-16T13:22:20.236212+00:00"
-  },
-  "33670698c027c4bc": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77353.html",
-    "title": "薬事審議会　医薬品第二部会を開催します",
-    "first_seen": "2026-11-16T13:22:20.236212+00:00"
-  },
-  "0935feca9d722c6a": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77291.html",
-    "title": "第７回2040年に向けた看護職員の養成・確保の在り方に関する検討会の開催について：開催案内",
-    "first_seen": "2026-11-16T13:22:20.236212+00:00"
-  },
-  "1b27649cc4952974": {
-    "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734_old2.html",
-    "title": "社会保障審議会（介護保険部会）",
-    "first_seen": "2026-11-16T13:22:20.236212+00:00"
-  },
-  "bb9e4f694696d900": {
-    "url": "https://www.fsa.go.jp/inter/bis/20261116/20261116.html",
-    "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「銀行勘定の金利リスクに関する追加的な第２の柱ガイダンス」について公表しました。",
-    "first_seen": "2026-11-16T13:22:20.595172+00:00"
-  },
-  "33434beb9baad278": {
-    "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261116a.htm",
-    "title": "バーゼル銀行監督委員会による市中協議文書「銀行勘定の金利リスクに関する追加的な第2の柱ガイダンス」の公表について",
-    "first_seen": "2026-11-16T13:22:20.830813+00:00"
-  },
-  "28b5f978c08d3e48": {
-    "url": "http://www.boj.or.jp/mopo/outlook/highlight/ten202610.htm",
-    "title": "展望レポートのハイライト （2026年10月）",
-    "first_seen": "2026-11-16T13:22:20.830813+00:00"
-  },
-  "e45395bdff339573": {
-    "url": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
-    "title": "業態別の日銀当座預金残高（10月）",
-    "first_seen": "2026-11-16T13:22:20.830813+00:00"
-  },
-  "d57dc88dd036b2c3": {
-    "url": "https://www.mof.go.jp/public_relations/ohter/2026111302.html",
-    "title": "システム障害に伴うメール受信不具合の復旧について",
-    "first_seen": "2026-11-16T13:22:22.010542+00:00"
-  },
   "557c8a076e71c2b6": {
     "url": "https://www.mhlw.go.jp/stf/newpage_77386.html",
     "title": "「全世代型リ・スキリング国民運動」（あなたのリスキリングアクション）を推進します",
@@ -3583,5 +3478,85 @@
     "url": "https://www.mof.go.jp/outside_link/20261215101304.html",
     "title": "貿易統計(令和8年11月分速報)【税関ホームページ】",
     "first_seen": "2026-12-16T04:07:42.813539+00:00"
+  },
+  "3089cfa0d5b92320": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78056.html",
+    "title": "第26回医薬品等行政評価・監視委員会を開催します",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "53078d0ab3b1b757": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78119.html",
+    "title": "第215回労働政策審議会労働条件分科会　議事録（2026年11月17日）",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "b929a8b7dc0bc75c": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78066.html",
+    "title": "第142社会保障審議会介護保険部会の開催について",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "8a447d240f35bf0f": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78053.html",
+    "title": "「第96回 労働政策審議会勤労者生活分科会中小企業退職金共済部会」を開催します（開催案内）",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "fc42792eb06a19b0": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78017.html",
+    "title": "令和８年度「テレワーク推進企業等厚生労働大臣表彰（輝くテレワーク賞)」の受賞者を決定しました～令和９年１月８日（金）に総務大臣表彰と併せて表彰式を開催～",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "2e8059986dbad942": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78010.html",
+    "title": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "623e05febaa77a16": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77962.html",
+    "title": "令和８年度第３回 厚生科学審議会医薬品医療機器制度部会の開催について（Web併用）",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "eebc30d3c5fb7a72": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77884.html",
+    "title": "第190回労働政策審議会安全衛生分科会（開催案内）",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "15e45899ea128c3c": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77752.html",
+    "title": "第５９回特定石綿被害建設業務労働者等認定審査会　開催案内",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "de811e07ab8845b9": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01_00007.html",
+    "title": "採用情報（期間業務職員（政策統括官（情報政策担当））募集情報）",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "9c80081aa49cb1b7": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77981.html",
+    "title": "「令和７年度　石綿による疾病に関する労災保険給付などの請求・決定状況まとめ（確定値）」を公表します",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "aca2018d836de8aa": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77975.html",
+    "title": "「令和７年度石綿ばく露作業による労災認定等事業場」を公表します",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "2c41ac0ffb5db272": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78019.html",
+    "title": "臨床研究法に関する相談窓口",
+    "first_seen": "2026-12-16T15:48:27.710081+00:00"
+  },
+  "8f25cf988c7eefc9": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
+    "title": "業態別の日銀当座預金残高（11月）",
+    "first_seen": "2026-12-16T15:48:28.495288+00:00"
+  },
+  "9cd6f12a2af81d38": {
+    "url": "http://www.boj.or.jp/about/release_2026/rel261216a.htm",
+    "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+    "first_seen": "2026-12-16T15:48:28.495288+00:00"
+  },
+  "1b55dacdff4887a6": {
+    "url": "https://www.mof.go.jp/public_relations/conference/my20261215.html",
+    "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
+    "first_seen": "2026-12-16T15:48:29.000557+00:00"
   }
 }
