@@ -3688,5 +3688,50 @@
     "url": "https://www.mof.go.jp/public_relations/202612181445.html",
     "title": "PHPの脆弱性対応に伴う国税庁ホームページ等の停止と再開のお知らせ",
     "first_seen": "2026-12-18T07:46:26.286773+00:00"
+  },
+  "35f72ce6685333ea": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77696.html",
+    "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）",
+    "first_seen": "2026-12-18T14:41:37.878339+00:00"
+  },
+  "844577ead4947d90": {
+    "url": "http://www.boj.or.jp/about/release/sousaidouga.htm",
+    "title": "総裁記者会見（12月18日）動画の配信開始",
+    "first_seen": "2026-12-18T14:41:38.950091+00:00"
+  },
+  "8f6344c94a637e5d": {
+    "url": "http://www.boj.or.jp/about/bcp/fin_bcp/fbcp261118a.htm",
+    "title": "市場レベルBCP・3市場合同訓練を実施",
+    "first_seen": "2026-12-18T14:41:38.950091+00:00"
+  },
+  "18847e3bf284ae74": {
+    "url": "https://www.mof.go.jp/public_relations/conference/my20261217.html",
+    "title": "片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))",
+    "first_seen": "2026-12-18T14:41:39.715916+00:00"
+  },
+  "70378ebed263f622": {
+    "url": "https://www.mof.go.jp/public_relations/ohter/20261218.html",
+    "title": "財務省ホームページのメンテナンスに伴うWebサイト・コンテンツの公開再開について",
+    "first_seen": "2026-12-18T14:41:39.715916+00:00"
+  },
+  "24fc6e06972bd67f": {
+    "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/shutokenwg/shutokenwg_index1.html",
+    "title": "第１回 首都圏空港物流ワーキンググループ（令和８年12月18日）　配付資料",
+    "first_seen": "2026-12-18T14:41:39.715916+00:00"
+  },
+  "da9b1674fc748c4a": {
+    "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokukoguchiwg/kokukoguchiwg_index1.html",
+    "title": "第１回 航空小口貨物ワーキンググループ（令和８年12月18日）　配付資料",
+    "first_seen": "2026-12-18T14:41:39.715916+00:00"
+  },
+  "005b81db649755ec": {
+    "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/tsukanhozeiwg/tsukanhozeiwg_index1.html",
+    "title": "第１回 通関業者・保税業者ワーキンググループ（令和８年12月18日）　配付資料",
+    "first_seen": "2026-12-18T14:41:39.715916+00:00"
+  },
+  "fb6fcff6cf90a0f8": {
+    "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/pfwg/pfwg_index1.html",
+    "title": "第１回 プラットフォーム事業者等ワーキンググループ（令和８年12月18日）　配付資料",
+    "first_seen": "2026-12-18T14:41:39.715916+00:00"
   }
 }
