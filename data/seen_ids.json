@@ -1,14 +1,4 @@
 {
-  "413f5d703e9c53b7": {
-    "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261020.htm",
-    "title": "営業毎旬報告（10月20日現在）",
-    "first_seen": "2026-11-21T12:08:11.501624+00:00"
-  },
-  "eda7c9851a0eed03": {
-    "url": "http://www.boj.or.jp/statistics/dl/loan/loos/release/loos2610.pdf",
-    "title": "主要銀行貸出動向アンケート調査（10月）",
-    "first_seen": "2026-11-21T12:08:11.501624+00:00"
-  },
   "a74f6b0e5af185b3": {
     "url": "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j14.htm",
     "title": "（日銀レビュー）企業の決算説明会テキストを用いた経済政策不確実性の考察",
@@ -3403,5 +3393,85 @@
     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
     "title": "国債金利情報(令和8年12月18日)",
     "first_seen": "2026-12-21T04:06:36.390667+00:00"
+  },
+  "37fca22cee8eedc4": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78238.html",
+    "title": "上野厚生労働大臣　閣議後記者会見のお知らせ",
+    "first_seen": "2026-12-21T12:37:08.289345+00:00"
+  },
+  "de7d62b170a3bd72": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78192.html",
+    "title": "第３９回厚生科学審議会がん登録部会の開催について（オンライン開催）",
+    "first_seen": "2026-12-21T12:37:08.289345+00:00"
+  },
+  "6c6365814db7b0ea": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78216.html",
+    "title": "第48回厚生科学審議会　臨床研究部会　開催案内",
+    "first_seen": "2026-12-21T12:37:08.289345+00:00"
+  },
+  "b2070b2b3bf62dee": {
+    "url": "https://www.mhlw.go.jp/stf/shingi/2024giji_00019.html",
+    "title": "第14回厚生科学審議会食品衛生監視部会　議事録",
+    "first_seen": "2026-12-21T12:37:08.289345+00:00"
+  },
+  "67101319bae54aeb": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78150.html",
+    "title": "日本ゲノム医療推進機構（GeMJ）においてデータ利活用サービス（プレ検索（簡易版・詳細版））を開始しました",
+    "first_seen": "2026-12-21T12:37:08.289345+00:00"
+  },
+  "aa1af0ecd718ee1f": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78121.html",
+    "title": "令和８年度輸入食品監視指導計画に基づく監視指導結果（中間報告）の公表",
+    "first_seen": "2026-12-21T12:37:08.289345+00:00"
+  },
+  "51f2e07ff8c39ecf": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77807.html",
+    "title": "第85回厚生科学審議会疾病対策部会臓器移植委員会 (Web会議) を開催します",
+    "first_seen": "2026-12-21T12:37:08.289345+00:00"
+  },
+  "56b171b1b1cc1fd9": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_77418.html",
+    "title": "薬事審議会血液事業部会令和８年度第３回運営委員会（資料）",
+    "first_seen": "2026-12-21T12:37:08.289345+00:00"
+  },
+  "a02cd9566958effa": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78110.html",
+    "title": "労働政策審議会建議「人材開発分科会報告～労働市場のインフラとなるスキル情報を整備し、実践的な人材育成を加速～について」を公表します",
+    "first_seen": "2026-12-21T12:37:08.289345+00:00"
+  },
+  "903bdb84c0e225bb": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78163.html",
+    "title": "第132回社会保障審議会医療部会の開催について",
+    "first_seen": "2026-12-21T12:37:08.289345+00:00"
+  },
+  "3e9208c61e27570f": {
+    "url": "http://www.boj.or.jp/about/recruit/rec261221a.htm",
+    "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
+    "first_seen": "2026-12-21T12:37:09.385341+00:00"
+  },
+  "95e0801c4d127ff4": {
+    "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+    "title": "【記者会見】植田総裁（12月18日分）",
+    "first_seen": "2026-12-21T12:37:09.385341+00:00"
+  },
+  "f0eacb03d75a24bf": {
+    "url": "https://www.mof.go.jp/public_relations/conference/my20261218.html",
+    "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月18日(金曜日))",
+    "first_seen": "2026-12-21T12:37:10.015482+00:00"
+  },
+  "089b1c2b5dc3619a": {
+    "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html",
+    "title": "国債市場特別参加者会合（第122回）議事要旨",
+    "first_seen": "2026-12-21T12:37:10.015482+00:00"
+  },
+  "306b027cdf4891cd": {
+    "url": "https://www.mof.go.jp/policy/filp/reference/flf_balance/zaiyuu/zaiyuu0811.html",
+    "title": "財政融資資金現在高（令和8年11月末）",
+    "first_seen": "2026-12-21T12:37:10.015482+00:00"
+  },
+  "2e8e4d0fd58ab750": {
+    "url": "https://www.mof.go.jp/policy/filp/reference/flf_balance/santou/santou0811.html",
+    "title": "産業投資現在高（令和8年11月末）",
+    "first_seen": "2026-12-21T12:37:10.015482+00:00"
   }
 }
