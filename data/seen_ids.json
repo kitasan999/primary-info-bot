@@ -3493,5 +3493,85 @@
     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
     "title": "国債金利情報(令和8年12月21日)",
     "first_seen": "2026-12-22T03:01:14.605676+00:00"
+  },
+  "1df05d1945053f7e": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_021225156_00117.html",
+    "title": "第230回労働政策審議会職業安定分科会を開催します",
+    "first_seen": "2026-12-22T11:00:08.178892+00:00"
+  },
+  "ad7d28172f477dc9": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78273.html",
+    "title": "令和９年度介護報酬改定に関する審議報告",
+    "first_seen": "2026-12-22T11:00:08.178892+00:00"
+  },
+  "aeb766f06ac2a4c9": {
+    "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/s2026/10.html",
+    "title": "「人口動態統計速報」令和８（2026）年10月分",
+    "first_seen": "2026-12-22T11:00:08.178892+00:00"
+  },
+  "79d2a94b6ae6559d": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78239.html",
+    "title": "第226回社会保障審議会医療保険部会（ペーパーレス）の開催について",
+    "first_seen": "2026-12-22T11:00:08.178892+00:00"
+  },
+  "8546397c67d2f43f": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78231.html",
+    "title": "第143社会保障審議会介護保険部会の開催について",
+    "first_seen": "2026-12-22T11:00:08.178892+00:00"
+  },
+  "80df4da6124383ed": {
+    "url": "https://www.mhlw.go.jp/stf/houdou/102-1_r06kekka.html",
+    "title": "令和６年社会保障に関する意識調査について",
+    "first_seen": "2026-12-22T11:00:08.178892+00:00"
+  },
+  "3446cad067e0b9a4": {
+    "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/keizai/2611/",
+    "title": "労働経済動向調査（令和８(2026)年11月）の概況",
+    "first_seen": "2026-12-22T11:00:08.178892+00:00"
+  },
+  "036e292aefe76995": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78037.html",
+    "title": "労働者派遣事業及び有料の職業紹介事業の許可を取り消しました",
+    "first_seen": "2026-12-22T11:00:08.178892+00:00"
+  },
+  "bf8f4f68fa1c02b7": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78260.html",
+    "title": "医療用医薬品の流通改善に関する懇談会（第43回）資料",
+    "first_seen": "2026-12-22T11:00:08.178892+00:00"
+  },
+  "d9a849278204e9bb": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "title": "日本銀行が保有する国債の銘柄別残高",
+    "first_seen": "2026-12-22T11:00:08.878720+00:00"
+  },
+  "27aca78bf69ece32": {
+    "url": "http://www.boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2611.htm",
+    "title": "日本銀行政策委員会月報（令和8年11月号）",
+    "first_seen": "2026-12-22T11:00:08.878720+00:00"
+  },
+  "c2d9ebd3e1909e7f": {
+    "url": "http://www.boj.or.jp/mopo/measures/select/s_release/srel261222a.htm",
+    "title": "気候変動対応オペにおける貸付対象先公募の結果について",
+    "first_seen": "2026-12-22T11:00:08.878720+00:00"
+  },
+  "3e432eb73ccd546f": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222a.htm",
+    "title": "流動性供給(第468回)入札において追加発行した国債の銘柄",
+    "first_seen": "2026-12-22T11:00:09.580814+00:00"
+  },
+  "3fc5fc8b74707dce": {
+    "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261120.html",
+    "title": "関税・外国為替等審議会　関税分科会（令和8年11月20日開催）議事録",
+    "first_seen": "2026-12-22T11:00:09.580814+00:00"
+  },
+  "79506b4b5ec4790f": {
+    "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/proceedings/kanb20261120.html",
+    "title": "関税・外国為替等審議会　関税分科会　特殊関税部会（令和8年11月20日開催）議事録",
+    "first_seen": "2026-12-22T11:00:09.580814+00:00"
+  },
+  "87688423f6f4b39d": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222.htm",
+    "title": "流動性供給(第468回)入札結果",
+    "first_seen": "2026-12-22T11:00:09.580814+00:00"
   }
 }
