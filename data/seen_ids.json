@@ -4363,5 +4363,15 @@
     "url": "https://www.mhlw.go.jp/stf/newpage_78404.html",
     "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
     "first_seen": "2026-12-25T18:29:24.231279+00:00"
+  },
+  "89d578673dd606bd": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx",
+    "title": "日本銀行が保有する国債の銘柄別残高",
+    "first_seen": "2026-12-25T23:18:26.766475+00:00"
+  },
+  "a928653cb255aec0": {
+    "url": "https://www.mof.go.jp/application-contact/procurement/seihuchoutatsu/index.htm",
+    "title": "政府調達情報",
+    "first_seen": "2026-12-25T23:18:27.389260+00:00"
   }
 }
