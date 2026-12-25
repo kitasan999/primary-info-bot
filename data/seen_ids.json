@@ -1,84 +1,4 @@
 {
-  "dc86685548384c69": {
-    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-syakai-chousabunsekisenmonkan.html",
-    "title": "採用情報（任期付職員（調査分析専門官又は主査）募集情報）",
-    "first_seen": "2026-11-25T03:25:33.479148+00:00"
-  },
-  "9bc57cce040e49d4": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77586.html",
-    "title": "第６９回　厚生科学審議会疾病対策部会　指定難病検討委員会（持ち回り）を開催します",
-    "first_seen": "2026-11-25T03:25:33.479148+00:00"
-  },
-  "fc0a70aa412dacd5": {
-    "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2609r/2609r.html",
-    "title": "毎月勤労統計調査ー2026（令和８）年９月分結果確報",
-    "first_seen": "2026-11-25T03:25:33.479148+00:00"
-  },
-  "835fffb5c198be77": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77577.html",
-    "title": "第２回「国民年金第３号被保険者制度等に関する検討会」資料",
-    "first_seen": "2026-11-25T03:25:33.479148+00:00"
-  },
-  "0f16273ea789754e": {
-    "url": "https://www.mhlw.go.jp/stf/newpage_77627.html",
-    "title": "第213回労働政策審議会労働条件分科会　議事録（2026年10月23日）",
-    "first_seen": "2026-11-25T03:25:33.479148+00:00"
-  },
-  "8ec995571b09170f": {
-    "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261120.htm",
-    "title": "営業毎旬報告（11月20日現在）",
-    "first_seen": "2026-11-25T03:25:34.391740+00:00"
-  },
-  "ec0ff7c49208246b": {
-    "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
-    "title": "貸出約定平均金利（9月）",
-    "first_seen": "2026-11-25T03:25:34.391740+00:00"
-  },
-  "d15920ebf5ca2e29": {
-    "url": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2610.pdf",
-    "title": "企業向けサービス価格指数（10月）",
-    "first_seen": "2026-11-25T03:25:34.391740+00:00"
-  },
-  "bbafa1664ff49a18": {
-    "url": "https://www.mof.go.jp/insideLink/20261124115034.html",
-    "title": "廣光　俊昭氏が「経済安全保障の経済学―管理された相互依存のための科学」について、講演しました",
-    "first_seen": "2026-11-25T03:25:34.883391+00:00"
-  },
-  "07d9e507ddbb2c2b": {
-    "url": "https://www.mof.go.jp/insideLink/20261124105802.html",
-    "title": "座談会「カンボジア中小企業 金融支援」を考える～支援の現場から見えた成果と今後の展望～（「ファイナンス寄稿」）",
-    "first_seen": "2026-11-25T03:25:34.883391+00:00"
-  },
-  "2b1c0947c8ae057a": {
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261125.htm",
-    "title": "40年利付国債（第19回）の入札発行（令和8年11月25日入札）",
-    "first_seen": "2026-11-25T03:25:34.883391+00:00"
-  },
-  "4b610e9ccbef957c": {
-    "url": "https://www.mof.go.jp/public_relations/2026112013.html",
-    "title": "財務省ホームページのメンテナンスに伴うWebサイト・コンテンツの公開再開について",
-    "first_seen": "2026-11-25T03:25:34.883391+00:00"
-  },
-  "bf75a396f3b0917f": {
-    "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261028.html",
-    "title": "財政投融資分科会（令和8年10月28日開催）議事要旨",
-    "first_seen": "2026-11-25T03:25:34.883391+00:00"
-  },
-  "6d26e638a374115e": {
-    "url": "https://www.mof.go.jp/policy/national_property/summary/property_audit/index.htm",
-    "title": "普通財産（未利用国有地）の状況",
-    "first_seen": "2026-11-25T03:25:34.883391+00:00"
-  },
-  "b201d948efd49454": {
-    "url": "https://www.mof.go.jp/policy/national_property/list/patent/index.htm",
-    "title": "国有特許権等一件別情報",
-    "first_seen": "2026-11-25T03:25:34.883391+00:00"
-  },
-  "8024d98ab6d9239b": {
-    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-    "title": "国債金利情報(令和8年11月24日)",
-    "first_seen": "2026-11-25T03:25:34.883391+00:00"
-  },
   "eab0a5b2b7cc1633": {
     "url": "https://www.mhlw.go.jp/stf/newpage_77496.html",
     "title": "第27回成年後見制度利用促進専門家会議　開催案内",
@@ -4138,5 +4058,165 @@
     "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261225.htm",
     "title": "新型窓口販売方式による2年利付国債（第492回）の発行条件等",
     "first_seen": "2026-12-24T23:54:54.596794+00:00"
+  },
+  "0b49156e0940cdc6": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78365.html",
+    "title": "令和９年度厚生労働省関係税制改正について",
+    "first_seen": "2026-12-25T04:46:11.286772+00:00"
+  },
+  "9bb27eac09566c10": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78322.html",
+    "title": "令和９年度　厚生労働省機構・定員査定について",
+    "first_seen": "2026-12-25T04:46:11.286772+00:00"
+  },
+  "573e9510df8a589b": {
+    "url": "https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/index.html",
+    "title": "令和９年度厚生労働省所管予算案関係",
+    "first_seen": "2026-12-25T04:46:11.286772+00:00"
+  },
+  "dfbe86e1739906af": {
+    "url": "https://www.mhlw.go.jp/wp/yosan/yosan/26hosei/index.html",
+    "title": "令和８年度厚生労働省第二次補正予算案の概要",
+    "first_seen": "2026-12-25T04:46:11.286772+00:00"
+  },
+  "a6f5dea3c9601332": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78355.html",
+    "title": "令和９年度厚生労働科学研究費補助金（食品の安全確保推進研究推進事業）の公募について",
+    "first_seen": "2026-12-25T04:46:11.286772+00:00"
+  },
+  "4c671406ef93e2da": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78226.html",
+    "title": "令和9年度　厚生労働科学研究費補助金公募要項（1次）",
+    "first_seen": "2026-12-25T04:46:11.286772+00:00"
+  },
+  "eae438425a52bcc2": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01.html",
+    "title": "採用情報（期間業務職員（健康・生活衛生局）募集情報）",
+    "first_seen": "2026-12-25T04:46:11.286772+00:00"
+  },
+  "c925a801f2867c6a": {
+    "url": "https://www.fsa.go.jp/news/r8/sonota/20261225_2.html",
+    "title": "令和９年度税制改正大綱における金融庁関係の主要項目について公表しました。",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "0493ff6f7c83b762": {
+    "url": "https://www.fsa.go.jp/common/conference/danwa/20261201-2.html",
+    "title": "国際関係,「J.P.モルガン ジャパン マーケッツ フォーラム」における片山金融担当大臣の講演資料を掲載しました。",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "49348dcffcbad1d5": {
+    "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261215-1.html",
+    "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月15日）について掲載しました。",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "466a6618064ca53f": {
+    "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261217-1.html",
+    "title": "記者会見,片山財務大臣兼内閣府特命担当大臣ぶら下がり記者会見の概要（令和８年12月17日）について掲載しました。",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "ebac57082bf9c40e": {
+    "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261218-1.html",
+    "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月18日）について掲載しました。",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "cf12cb52defb2098": {
+    "url": "https://www.fsa.go.jp/common/about/sonota/shougai_joukyou.html",
+    "title": "その他,障害者である職員の任免状況（令和８年６月１日現在）について公表しました。",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "7428d7096628af7e": {
+    "url": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-14/ginnsyou-14.html",
+    "title": "採用,期間業務職員を募集しています。（主任金融サービス相談員、金融サービス相談員）",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "0cbd74e6685b47fa": {
+    "url": "https://www.fsa.go.jp/common/about/kaikaku/monitoring/index.html",
+    "title": "「モニタリング実務上の考え方と視点」について公表しました。",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "2432564bad7e0059": {
+    "url": "https://www.fsa.go.jp/news/r8/hoken/20261224/20261224.html",
+    "title": "「保険会社向けの総合的な監督指針」の一部改正（案）に対するパブリックコメントの結果等について公表しました。",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "a4eaee6317a6e97d": {
+    "url": "https://www.fsa.go.jp/inter/ios/20261224/20261224.html",
+    "title": "国際関係,証券監督者国際機構（IOSCO）による「耐量子計算機暗号への移行に関する声明」について公表しました。",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "be144ca1598976ae": {
+    "url": "https://www.fsa.go.jp/ordinary/earthquake202401/press.html",
+    "title": "令和６年能登半島地震関連情報に関する特設ページを更新しました。（令和８年12月24日 10時00分時点）",
+    "first_seen": "2026-12-25T04:46:11.618086+00:00"
+  },
+  "1b84a43a5a696960": {
+    "url": "https://www.mof.go.jp/insideLink/20261224131234.html",
+    "title": "ディスカッション・ペーパーを掲載しました「日本の金融所得の分布－2019 年と2023 年の所得税確定申告書及び法定調書データを用いた分析－」",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "c3975408de0c5a82": {
+    "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20261225.html",
+    "title": "令和９年度財務省所管予算概算が決まりました",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "173fa87b64616a1c": {
+    "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2026/hosei2_20261225.html",
+    "title": "令和8年度財務省所管一般会計補正予算（第2号）概算が決まりました",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "f8e6aaa4804d13b8": {
+    "url": "https://www.mof.go.jp/jgbs/issuance_plan/kojinmuke_new/20261225.html",
+    "title": "個人向け国債の新商品等を公表しました",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "487a9e563a0ae8d2": {
+    "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/20261225.html",
+    "title": "令和９年度国債発行計画等を策定しました",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "a5ec95e0f38feed7": {
+    "url": "https://www.mof.go.jp/policy/filp/plan/fy2027/20261225.html",
+    "title": "令和９年度財政投融資計画",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "620bb42bff014817": {
+    "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261224.html",
+    "title": "財政投融資分科会（令和8年12月24日開催）資料一覧",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "e23fba7729939b9d": {
+    "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/index.html",
+    "title": "税制改正の概要",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "36c42614f7a5fe84": {
+    "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html",
+    "title": "令和９年度予算政府案",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "f9a06ca8878d93e0": {
+    "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/20261225.html",
+    "title": "令和８年度補正予算（第２号）",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "511827199ae833d4": {
+    "url": "https://www.mof.go.jp/policy/filp/reference/flf_interest_rate/kinrir8/yotaku20261225.html",
+    "title": "財政融資資金預託金利（令和9年1月1日以降適用）",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "868df3853db7c5b6": {
+    "url": "https://www.mof.go.jp/policy/filp/reference/flf_interest_rate/kinrir8/kashi20261225.html",
+    "title": "財政融資資金貸付金利（令和9年1月1日以降適用）",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "1e2c0aa8967e01ea": {
+    "url": "https://www.mof.go.jp/faq/index.htm",
+    "title": "財務省FAQ",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
+  },
+  "0a7b464d31820d73": {
+    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "title": "国債金利情報(令和8年12月24日)",
+    "first_seen": "2026-12-25T04:46:12.474145+00:00"
   }
 }
