@@ -1,14 +1,4 @@
 {
-  "7ffbc2716239ef5e": {
-    "url": "http://www.boj.or.jp/about/release_2026/rel261027a.htm",
-    "title": "情報セキュリティ・セミナー「AIエージェント時代に求められるセキュリティ戦略と課題」開催のお知らせ",
-    "first_seen": "2026-11-26T23:29:11.908555+00:00"
-  },
-  "0952b8ef30f5197d": {
-    "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126pd.html",
-    "title": "国債市場特別参加者会合（第121回）議事の要点",
-    "first_seen": "2026-11-26T23:29:12.480882+00:00"
-  },
   "aaccab9e78123439": {
     "url": "https://www.mhlw.go.jp/stf/newpage_77691.html",
     "title": "第45回「肢体不自由児・者の美術展／デジタル写真展」の開催",
@@ -4303,5 +4293,20 @@
     "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261124114759.html",
     "title": "外為法改正に伴う届出書及び報告書の取扱いについて（経過措置期間：令和9年1月4日～2月2日）",
     "first_seen": "2026-12-26T21:25:22.196909+00:00"
+  },
+  "2e6175d8f3e791c8": {
+    "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261126a.htm",
+    "title": "金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」の公表について",
+    "first_seen": "2026-12-27T01:11:41.781760+00:00"
+  },
+  "67c4078b4eaeb0a2": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/other_gai/gai2609.pdf",
+    "title": "令和8年度上半期末の日本銀行保有外貨資産の残高",
+    "first_seen": "2026-12-27T01:11:41.781760+00:00"
+  },
+  "5ce9457f84163499": {
+    "url": "http://www.boj.or.jp/finsys/rfs/rfs261126.pdf",
+    "title": "地域金融強化のための特別当座預金制度に基づく特別付利の実施について",
+    "first_seen": "2026-12-27T01:11:41.781760+00:00"
   }
 }
