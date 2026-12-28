@@ -1,40 +1,5 @@
 [
   {
-    "timestamp": "2026-12-25T18:29:24.231326+00:00",
-    "source_id": "mhlw_news",
-    "status": "ok",
-    "fetched": 189,
-    "new": 1
-  },
-  {
-    "timestamp": "2026-12-25T18:29:24.675060+00:00",
-    "source_id": "mhlw_kinkyu",
-    "status": "ok",
-    "fetched": 1,
-    "new": 0
-  },
-  {
-    "timestamp": "2026-12-25T18:29:24.925644+00:00",
-    "source_id": "fsa_news",
-    "status": "ok",
-    "fetched": 15,
-    "new": 0
-  },
-  {
-    "timestamp": "2026-12-25T18:29:25.329474+00:00",
-    "source_id": "boj_news",
-    "status": "ok",
-    "fetched": 82,
-    "new": 0
-  },
-  {
-    "timestamp": "2026-12-25T18:29:26.293150+00:00",
-    "source_id": "mof_news",
-    "status": "ok",
-    "fetched": 100,
-    "new": 0
-  },
-  {
     "timestamp": "2026-12-25T23:18:26.077599+00:00",
     "source_id": "mhlw_news",
     "status": "ok",
@@ -348,5 +313,40 @@
     "status": "ok",
     "fetched": 100,
     "new": 0
+  },
+  {
+    "timestamp": "2026-12-28T00:36:23.211957+00:00",
+    "source_id": "mhlw_news",
+    "status": "ok",
+    "fetched": 180,
+    "new": 3
+  },
+  {
+    "timestamp": "2026-12-28T00:36:23.658573+00:00",
+    "source_id": "mhlw_kinkyu",
+    "status": "ok",
+    "fetched": 1,
+    "new": 0
+  },
+  {
+    "timestamp": "2026-12-28T00:36:23.931951+00:00",
+    "source_id": "fsa_news",
+    "status": "ok",
+    "fetched": 15,
+    "new": 0
+  },
+  {
+    "timestamp": "2026-12-28T00:36:24.419827+00:00",
+    "source_id": "boj_news",
+    "status": "ok",
+    "fetched": 76,
+    "new": 2
+  },
+  {
+    "timestamp": "2026-12-28T00:36:25.033273+00:00",
+    "source_id": "mof_news",
+    "status": "ok",
+    "fetched": 100,
+    "new": 1
   }
 ]
