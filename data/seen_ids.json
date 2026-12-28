@@ -1,14 +1,4 @@
 {
-  "476be17351af8b31": {
-    "url": "http://www.boj.or.jp/mopo/measures/select/s_release/srel261028a.htm",
-    "title": "金融市場調節取引の2026年度対象先公募の結果等について",
-    "first_seen": "2026-11-28T01:08:00.313585+00:00"
-  },
-  "b9af69aabaea65f1": {
-    "url": "https://www.mof.go.jp/about_mof/councils/policy_evaluation/proceedings/outline/20261021112623.html",
-    "title": "第87回 財務省政策評価懇談会（10月20日開催）議事要旨",
-    "first_seen": "2026-11-28T01:08:01.607524+00:00"
-  },
   "9b4b7342ac7a94a2": {
     "url": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/index.html",
     "title": "令和９年 医政局所管国家試験会場（予定）一覧",
@@ -4163,5 +4153,65 @@
     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
     "title": "国債金利情報(令和8年12月25日)",
     "first_seen": "2026-12-28T00:36:25.033231+00:00"
+  },
+  "4cc610a1c4ab9a10": {
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/database/iryomap/index.html",
+    "title": "医療費の地域差分析",
+    "first_seen": "2026-12-28T07:44:33.984176+00:00"
+  },
+  "89b006f61e4d5d00": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_78424.html",
+    "title": "第４８回がん検診のあり方に関する検討会（議事要旨）",
+    "first_seen": "2026-12-28T07:44:33.984176+00:00"
+  },
+  "8599a0eb5a341641": {
+    "url": "https://www.mhlw.go.jp/bunya/iyakuhin/yakuzaishi/menkyo.html",
+    "title": "薬剤師免許の申請手続き等について",
+    "first_seen": "2026-12-28T07:44:33.984176+00:00"
+  },
+  "fab22dcc9e91f0a4": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-syokugyouanteikyoku.html",
+    "title": "採用情報（期間業務職員（職業安定局） )募集情報",
+    "first_seen": "2026-12-28T07:44:33.984176+00:00"
+  },
+  "b554f9d319e7d0d0": {
+    "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-roudoukijunkyoku.html",
+    "title": "採用情報（非常勤職員（労働基準局）募集情報）",
+    "first_seen": "2026-12-28T07:44:33.984176+00:00"
+  },
+  "e4da23f0226b2dc2": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261228.htm",
+    "title": "交付税及び譲与税配付金特別会計の借入金の入札予定（令和8年12月28日公表）",
+    "first_seen": "2026-12-28T07:44:35.962689+00:00"
+  },
+  "e91d2fa6c64d0dcb": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+    "title": "30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+    "first_seen": "2026-12-28T07:44:35.962689+00:00"
+  },
+  "518ce9e756d6946a": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+    "title": "10年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+    "first_seen": "2026-12-28T07:44:35.962689+00:00"
+  },
+  "396623c59aceb659": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228c.htm",
+    "title": "国庫短期証券（第1430回）の発行予定額等",
+    "first_seen": "2026-12-28T07:44:35.962689+00:00"
+  },
+  "4b791d53286e4117": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228b.htm",
+    "title": "国庫短期証券（第1429回）の発行予定額等",
+    "first_seen": "2026-12-28T07:44:35.962689+00:00"
+  },
+  "ef01b5d5a8b05038": {
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228a.htm",
+    "title": "国庫短期証券（第1428回）の発行予定額等",
+    "first_seen": "2026-12-28T07:44:35.962689+00:00"
+  },
+  "16cfef39eba4ba69": {
+    "url": "https://www.mof.go.jp/insideLink/20261222150850.html",
+    "title": "国債の償還予定額（令和9年1月分）",
+    "first_seen": "2026-12-28T07:44:35.962689+00:00"
   }
 }
