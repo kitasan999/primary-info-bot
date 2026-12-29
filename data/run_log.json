@@ -1,40 +1,5 @@
 [
   {
-    "timestamp": "2026-12-26T11:27:11.799446+00:00",
-    "source_id": "mhlw_news",
-    "status": "ok",
-    "fetched": 189,
-    "new": 0
-  },
-  {
-    "timestamp": "2026-12-26T11:27:12.149355+00:00",
-    "source_id": "mhlw_kinkyu",
-    "status": "ok",
-    "fetched": 1,
-    "new": 0
-  },
-  {
-    "timestamp": "2026-12-26T11:27:12.411793+00:00",
-    "source_id": "fsa_news",
-    "status": "ok",
-    "fetched": 15,
-    "new": 0
-  },
-  {
-    "timestamp": "2026-12-26T11:27:12.557175+00:00",
-    "source_id": "boj_news",
-    "status": "ok",
-    "fetched": 79,
-    "new": 0
-  },
-  {
-    "timestamp": "2026-12-26T11:27:13.285373+00:00",
-    "source_id": "mof_news",
-    "status": "ok",
-    "fetched": 100,
-    "new": 0
-  },
-  {
     "timestamp": "2026-12-26T17:21:47.637744+00:00",
     "source_id": "mhlw_news",
     "status": "ok",
@@ -348,5 +313,39 @@
     "status": "ok",
     "fetched": 100,
     "new": 1
+  },
+  {
+    "timestamp": "2026-12-29T02:10:03.707362+00:00",
+    "source_id": "mhlw_news",
+    "status": "ok",
+    "fetched": 186,
+    "new": 0
+  },
+  {
+    "timestamp": "2026-12-29T02:10:03.929624+00:00",
+    "source_id": "mhlw_kinkyu",
+    "status": "ok",
+    "fetched": 1,
+    "new": 0
+  },
+  {
+    "timestamp": "2026-12-29T02:10:04.176373+00:00",
+    "source_id": "fsa_news",
+    "status": "ok",
+    "fetched": 15,
+    "new": 0
+  },
+  {
+    "timestamp": "2026-12-29T02:10:05.356053+00:00",
+    "source_id": "boj_news",
+    "status": "ok",
+    "fetched": 74,
+    "new": 1
+  },
+  {
+    "timestamp": "2026-12-29T02:10:20.616821+00:00",
+    "source_id": "mof_news",
+    "status": "error",
+    "message": "RSS取得失敗: mof_news (<unknown>:2:356: mismatched tag)"
   }
 ]

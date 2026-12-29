@@ -4253,5 +4253,10 @@
     "url": "https://www.mof.go.jp/about_mof/privacy_policy/index.html",
     "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
     "first_seen": "2026-12-28T18:35:31.559219+00:00"
+  },
+  "455d3b5e6dce0eba": {
+    "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+    "title": "貸出約定平均金利（11月）",
+    "first_seen": "2026-12-29T02:10:05.356014+00:00"
   }
 }
