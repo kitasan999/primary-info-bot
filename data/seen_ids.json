@@ -3878,5 +3878,20 @@
     "url": "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
     "title": "債券市場サーベイ（2026年11月調査）",
     "first_seen": "2027-01-01T15:36:21.144080+00:00"
+  },
+  "e9ebed912bf176c9": {
+    "url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "title": "決済動向（11月）",
+    "first_seen": "2027-01-01T21:58:06.629818+00:00"
+  },
+  "90d002105f4f5480": {
+    "url": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+    "title": "貸出約定平均金利（11月）",
+    "first_seen": "2027-01-01T21:58:06.629818+00:00"
+  },
+  "7f3e7e645c7a7acb": {
+    "url": "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+    "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+    "first_seen": "2027-01-01T21:58:06.629818+00:00"
   }
 }
