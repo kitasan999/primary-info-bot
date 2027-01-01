@@ -3848,5 +3848,35 @@
     "url": "http://www.boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx",
     "title": "日銀当座預金増減要因と金融調節（11月実績）",
     "first_seen": "2026-12-31T18:24:49.414741+00:00"
+  },
+  "a6cdd46c7ab7f02a": {
+    "url": "https://www.mhlw.go.jp/toukei/saikin/hw/judan/taishousha/tn_00.html",
+    "title": "調査対象の皆様へ（中高年者縦断調査について）",
+    "first_seen": "2027-01-01T15:36:19.049281+00:00"
+  },
+  "b2255ce51c92d082": {
+    "url": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html",
+    "title": "その他,金融機関における貸付条件の変更等の状況についてを更新しました。",
+    "first_seen": "2027-01-01T15:36:19.444076+00:00"
+  },
+  "2675787bb0df3e78": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
+    "title": "営業毎旬報告（11月30日現在）",
+    "first_seen": "2027-01-01T15:36:21.144080+00:00"
+  },
+  "e0047d903fc6c522": {
+    "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
+    "title": "貸出約定平均金利（10月）",
+    "first_seen": "2027-01-01T15:36:21.144080+00:00"
+  },
+  "c5581c11bc765ce0": {
+    "url": "http://www.boj.or.jp/statistics/boj/other/mb/mb.htm",
+    "title": "マネタリーベース（11月）",
+    "first_seen": "2027-01-01T15:36:21.144080+00:00"
+  },
+  "ad19c620f4c9f863": {
+    "url": "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
+    "title": "債券市場サーベイ（2026年11月調査）",
+    "first_seen": "2027-01-01T15:36:21.144080+00:00"
   }
 }
